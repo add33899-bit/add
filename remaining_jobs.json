@@ -1,0 +1,237 @@
+[
+  {
+    "name": "0256s-0266s_survey_monitor",
+    "prompt": "Japanese YouTube tutorial infographic slide for NG side hustle #2.\n\nSTYLE:\n- Background: Dark gray to black gradient (negative theme)\n- Text color: White with red X mark\n- Design: Number badge with prohibition symbol\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large number \"②\" circle badge\n- Large red X mark overlay\n- Main Japanese text (VERY LARGE, centered, bold): \"②アンケート\"\n- Sub text: \"スキマ時間\"\n- Checklist icon with X\n- No English text\n\nCRITICAL: The Japanese characters \"②アンケート\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0256s-0266s_survey_monitor.png"
+  },
+  {
+    "name": "0270s-0280s_hourly_wage_80",
+    "prompt": "Japanese YouTube tutorial infographic slide showing unbelievably low wage.\n\nSTYLE:\n- Background: Dark red to black gradient (extreme warning theme)\n- Text color: White with bright red accents\n- Design: Shocking low wage emphasis\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Shocked/crying emoji icon\n- Main Japanese text (VERY LARGE, centered, bold): \"時給80円\"\n- Sub text: \"物理的に無理\"\n- Small coin icons showing tiny amount\n- No English text\n\nCRITICAL: The Japanese characters \"時給80円\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0270s-0280s_hourly_wage_80.png"
+  },
+  {
+    "name": "0279s-0289s_ai_beauty",
+    "prompt": "Japanese YouTube tutorial infographic slide for NG side hustle #3.\n\nSTYLE:\n- Background: Dark red to orange gradient (most dangerous warning)\n- Text color: White with red warning\n- Design: Number badge with large prohibition symbol\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large number \"③\" circle badge\n- Large red X mark overlay\n- Main Japanese text (VERY LARGE, centered, bold): \"③AI美女\"\n- Sub text: \"一番厄介\"\n- Video/camera icon with prohibition mark\n- No English text\n\nCRITICAL: The Japanese characters \"③AI美女\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0279s-0289s_ai_beauty.png"
+  },
+  {
+    "name": "0295s-0305s_customer_acquisition",
+    "prompt": "Japanese YouTube tutorial infographic slide showing difficulty of customer acquisition.\n\nSTYLE:\n- Background: Dark orange to red gradient (high difficulty theme)\n- Text color: White with warning accents\n- Design: Difficult task visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Megaphone icon with difficulty/sweat symbol\n- Main Japanese text (VERY LARGE, centered, bold): \"集客必須\"\n- Sub text: \"マーケ知識必要\"\n- Uphill/mountain icon showing difficulty\n- No English text\n\nCRITICAL: The Japanese characters \"集客必須\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0295s-0305s_customer_acquisition.png"
+  },
+  {
+    "name": "0368s-0378s_common_points",
+    "prompt": "Japanese YouTube tutorial infographic slide summarizing three common NG points.\n\nSTYLE:\n- Background: Dark red to orange gradient (warning summary theme)\n- Text color: White with red warning accents\n- Design: Three warning points layout\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Three warning triangle icons\n- Main Japanese text (VERY LARGE, centered, bold): \"共通点3つ\"\n- Sub text: \"全部NG理由\"\n- Small icons: low wage, time waste, difficult\n- No English text\n\nCRITICAL: The Japanese characters \"共通点3つ\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0368s-0378s_common_points.png"
+  },
+  {
+    "name": "0404s-0414s_recommended_section",
+    "prompt": "Japanese YouTube tutorial infographic slide with positive section header.\n\nSTYLE:\n- Background: Dark blue to gold gradient (positive transition theme)\n- Text color: White with gold accents\n- Design: Section header with success symbols\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Two stars or large checkmarks\n- Main Japanese text (VERY LARGE, centered, bold): \"おすすめ2つ\"\n- Sub text: \"稼げる副業\"\n- Sparkle/shine effects\n- No English text\n\nCRITICAL: The Japanese characters \"おすすめ2つ\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0404s-0414s_recommended_section.png"
+  },
+  {
+    "name": "0412s-0422s_ai_writing",
+    "prompt": "Japanese YouTube tutorial infographic slide for recommended option #1.\n\nSTYLE:\n- Background: Dark blue gradient (professional theme)\n- Text color: White with blue accents\n- Design: Writing/document focus\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Document/pen icon with AI chip\n- Main Japanese text (VERY LARGE, centered, bold): \"ライティング\"\n- Sub text: \"記事を書く\"\n- Keyboard or writing tool icon\n- No English text\n\nCRITICAL: The Japanese characters \"ライティング\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0412s-0422s_ai_writing.png"
+  },
+  {
+    "name": "0412s-0422s_ai_doujin",
+    "prompt": "Japanese YouTube tutorial infographic slide for recommended option #2.\n\nSTYLE:\n- Background: Dark purple gradient (creative theme)\n- Text color: White with purple accents\n- Design: Image/art focus\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Image/art palette icon with AI chip\n- Main Japanese text (VERY LARGE, centered, bold): \"AI同人\"\n- Sub text: \"画像を売る\"\n- Picture frame or gallery icon\n- No English text\n\nCRITICAL: The Japanese characters \"AI同人\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0412s-0422s_ai_doujin.png"
+  },
+  {
+    "name": "0424s-0434s_three_strengths",
+    "prompt": "Japanese YouTube tutorial infographic slide showing three success factors.\n\nSTYLE:\n- Background: Dark green to gold gradient (success theme)\n- Text color: White with gold accents\n- Design: Three success points layout\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Three large green checkmarks\n- Main Japanese text (VERY LARGE, centered, bold): \"3つの強み\"\n- Sub text: \"確実+積上+集客不要\"\n- Success/trophy icons\n- No English text\n\nCRITICAL: The Japanese characters \"3つの強み\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0424s-0434s_three_strengths.png"
+  },
+  {
+    "name": "0457s-0467s_writing_section",
+    "prompt": "Japanese YouTube tutorial infographic slide for section header #1.\n\nSTYLE:\n- Background: Dark blue gradient (professional theme)\n- Text color: White with blue accents\n- Design: Section header with number badge\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large number \"①\" circle badge\n- Pen/document icon\n- Main Japanese text (VERY LARGE, centered, bold): \"①ライティング\"\n- Sub text: \"記事作成\"\n- No English text\n\nCRITICAL: The Japanese characters \"①ライティング\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0457s-0467s_writing_section.png"
+  },
+  {
+    "name": "0480s-0490s_time_half",
+    "prompt": "Japanese YouTube tutorial infographic slide showing time efficiency.\n\nSTYLE:\n- Background: Dark cyan gradient (efficiency theme)\n- Text color: White with lightning effects\n- Design: Speed/efficiency visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Clock icon with lightning bolt\n- Main Japanese text (VERY LARGE, centered, bold): \"時間半分\"\n- Sub text: \"3時間→1.5時間\"\n- AI chip icon with speed lines\n- No English text\n\nCRITICAL: The Japanese characters \"時間半分\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0480s-0490s_time_half.png"
+  },
+  {
+    "name": "0524s-0534s_hourly_9000",
+    "prompt": "Japanese YouTube tutorial infographic slide showing high earning potential.\n\nSTYLE:\n- Background: Dark gold gradient (high value theme)\n- Text color: White with gold accents\n- Design: High wage emphasis\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large yen symbol with upward arrow\n- Main Japanese text (VERY LARGE, centered, bold): \"時給9000円\"\n- Sub text: \"3円×3000字\"\n- Sparkle/shine effects around number\n- No English text\n\nCRITICAL: The Japanese characters \"時給9000円\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0524s-0534s_hourly_9000.png"
+  },
+  {
+    "name": "0545s-0555s_monthly_1_10",
+    "prompt": "Japanese YouTube tutorial infographic slide showing income progression.\n\nSTYLE:\n- Background: Dark green to gold gradient (growth theme)\n- Text color: White with gold accents\n- Design: Upward staircase progression\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Upward staircase icon with yen symbols at each step\n- Main Japanese text (VERY LARGE, centered, bold): \"月1〜10万\"\n- Sub text: \"6ヶ月で10万\"\n- Growth arrow pointing up\n- No English text\n\nCRITICAL: The Japanese characters \"月1〜10万\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0545s-0555s_monthly_1_10.png"
+  },
+  {
+    "name": "0557s-0567s_case_study_10",
+    "prompt": "Japanese YouTube tutorial infographic slide showing real success case.\n\nSTYLE:\n- Background: Dark blue to gold gradient (success proof theme)\n- Text color: White with gold accents\n- Design: Success badge/certificate\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Person icon with success badge/star\n- Main Japanese text (VERY LARGE, centered, bold): \"実例：月10万\"\n- Sub text: \"32歳女性\"\n- Checkmark or trophy icon\n- No English text\n\nCRITICAL: The Japanese characters \"実例：月10万\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0557s-0567s_case_study_10.png"
+  },
+  {
+    "name": "0652s-0662s_transformation_500_100k",
+    "prompt": "Japanese YouTube tutorial infographic slide showing dramatic transformation.\n\nSTYLE:\n- Background: Dark red to gold gradient (transformation theme)\n- Text color: White with gold accents\n- Design: Dramatic increase visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large upward arrow showing dramatic increase\n- Main Japanese text (VERY LARGE, centered, bold): \"500円→10万\"\n- Sub text: \"200倍に\"\n- Transformation/butterfly icon\n- No English text\n\nCRITICAL: The Japanese characters \"500円→10万\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0652s-0662s_transformation_500_100k.png"
+  },
+  {
+    "name": "0695s-0705s_efficiency_3x",
+    "prompt": "Japanese YouTube tutorial infographic slide showing AI productivity boost.\n\nSTYLE:\n- Background: Dark cyan to blue gradient (tech efficiency theme)\n- Text color: White with bright blue accents\n- Design: Multiplication/boost visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- AI chip icon with multiplication symbol \"×3\"\n- Main Japanese text (VERY LARGE, centered, bold): \"効率3倍\"\n- Sub text: \"ChatGPT活用\"\n- Rocket or boost icon\n- No English text\n\nCRITICAL: The Japanese characters \"効率3倍\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0695s-0705s_efficiency_3x.png"
+  },
+  {
+    "name": "0705s-0715s_doujin_section",
+    "prompt": "Japanese YouTube tutorial infographic slide for section header #2.\n\nSTYLE:\n- Background: Dark purple gradient (creative theme)\n- Text color: White with purple accents\n- Design: Section header with number badge\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large number \"②\" circle badge\n- Art/image icon\n- Main Japanese text (VERY LARGE, centered, bold): \"②AI同人\"\n- Sub text: \"画像販売\"\n- No English text\n\nCRITICAL: The Japanese characters \"②AI同人\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0705s-0715s_doujin_section.png"
+  },
+  {
+    "name": "0720s-0730s_monthly_30_60",
+    "prompt": "Japanese YouTube tutorial infographic slide showing high revenue achievement.\n\nSTYLE:\n- Background: Dark gold to red gradient (premium achievement theme)\n- Text color: White with gold crown\n- Design: High-value success display\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large yen symbol with crown icon\n- Main Japanese text (VERY LARGE, centered, bold): \"月30〜60万\"\n- Sub text: \"馬井の実績\"\n- Sparkle/shine effects\n- No English text\n\nCRITICAL: The Japanese characters \"月30〜60万\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0720s-0730s_monthly_30_60.png"
+  },
+  {
+    "name": "0735s-0745s_no_customer_acquisition",
+    "prompt": "Japanese YouTube tutorial infographic slide showing no marketing burden.\n\nSTYLE:\n- Background: Dark green gradient (advantage theme)\n- Text color: White with green checkmark\n- Design: Freedom from burden visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large green checkmark over marketplace icon\n- Main Japanese text (VERY LARGE, centered, bold): \"集客不要\"\n- Sub text: \"お客様は既に\"\n- Relaxed/easy icon\n- No English text\n\nCRITICAL: The Japanese characters \"集客不要\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0735s-0745s_no_customer_acquisition.png"
+  },
+  {
+    "name": "0740s-0750s_critical_difference",
+    "prompt": "Japanese YouTube tutorial infographic slide showing NG vs OK comparison.\n\nSTYLE:\n- Background: Dark blue to green gradient (comparison theme)\n- Text color: White with contrasting accents\n- Design: Side-by-side comparison\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large red X mark vs large green checkmark\n- Main Japanese text (VERY LARGE, centered, bold): \"決定的違い\"\n- Sub text: \"集客の有無\"\n- Comparison arrows\n- No English text\n\nCRITICAL: The Japanese characters \"決定的違い\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0740s-0750s_critical_difference.png"
+  },
+  {
+    "name": "0807s-0817s_asset_type",
+    "prompt": "Japanese YouTube tutorial infographic slide showing passive income building.\n\nSTYLE:\n- Background: Dark purple to gold gradient (wealth building theme)\n- Text color: White with gold accents\n- Design: Stacking/building visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Stacked coins or building blocks icon\n- Main Japanese text (VERY LARGE, centered, bold): \"資産型\"\n- Sub text: \"ずっと売れる\"\n- Infinity or loop symbol\n- No English text\n\nCRITICAL: The Japanese characters \"資産型\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0807s-0817s_asset_type.png"
+  },
+  {
+    "name": "0828s-0838s_synergy_effect",
+    "prompt": "Japanese YouTube tutorial infographic slide showing synergy effect.\n\nSTYLE:\n- Background: Dark green to teal gradient (synergy theme)\n- Text color: White with connecting lines\n- Design: Connected chain visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Connected chain of product/book icons\n- Main Japanese text (VERY LARGE, centered, bold): \"相乗効果\"\n- Sub text: \"20冊が連動\"\n- Network/connection lines\n- No English text\n\nCRITICAL: The Japanese characters \"相乗効果\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0828s-0838s_synergy_effect.png"
+  },
+  {
+    "name": "0845s-0855s_monthly_10_20",
+    "prompt": "Japanese YouTube tutorial infographic slide showing rapid growth.\n\nSTYLE:\n- Background: Dark purple to gold gradient (explosive growth theme)\n- Text color: White with gold accents\n- Design: Exponential growth curve\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Exponential growth curve with hockey stick shape\n- Main Japanese text (VERY LARGE, centered, bold): \"月10〜20万\"\n- Sub text: \"6ヶ月で20万\"\n- Upward rocket icon\n- No English text\n\nCRITICAL: The Japanese characters \"月10〜20万\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0845s-0855s_monthly_10_20.png"
+  },
+  {
+    "name": "0857s-0867s_case_study_18",
+    "prompt": "Japanese YouTube tutorial infographic slide showing real success case.\n\nSTYLE:\n- Background: Dark purple to gold gradient (success proof theme)\n- Text color: White with gold accents\n- Design: Success badge/certificate\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Person icon with success badge/star\n- Main Japanese text (VERY LARGE, centered, bold): \"実例：月18万\"\n- Sub text: \"29歳男性\"\n- Checkmark or trophy icon\n- No English text\n\nCRITICAL: The Japanese characters \"実例：月18万\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0857s-0867s_case_study_18.png"
+  },
+  {
+    "name": "0962s-0972s_transformation_1500_180k",
+    "prompt": "Japanese YouTube tutorial infographic slide showing extreme transformation.\n\nSTYLE:\n- Background: Dark red to gold gradient (miracle transformation theme)\n- Text color: White with gold accents\n- Design: Dramatic increase visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large upward arrow showing dramatic increase\n- Main Japanese text (VERY LARGE, centered, bold): \"1500円→18万\"\n- Sub text: \"120倍に\"\n- Explosion/burst icon showing dramatic change\n- No English text\n\nCRITICAL: The Japanese characters \"1500円→18万\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0962s-0972s_transformation_1500_180k.png"
+  },
+  {
+    "name": "0975s-0985s_accumulation_type",
+    "prompt": "Japanese YouTube tutorial infographic slide showing asset building.\n\nSTYLE:\n- Background: Dark green to gold gradient (wealth accumulation theme)\n- Text color: White with gold accents\n- Design: Building blocks stacking up\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Building blocks stacking upward\n- Main Japanese text (VERY LARGE, centered, bold): \"積み上げ型\"\n- Sub text: \"5冊目から加速\"\n- Staircase or pyramid showing growth\n- No English text\n\nCRITICAL: The Japanese characters \"積み上げ型\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0975s-0985s_accumulation_type.png"
+  },
+  {
+    "name": "0990s-1000s_which_choice",
+    "prompt": "Japanese YouTube tutorial infographic slide with choice section header.\n\nSTYLE:\n- Background: Dark orange gradient (decision theme)\n- Text color: White with bold emphasis\n- Design: Two paths with question mark\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large question mark icon\n- Two diverging arrows/paths\n- Main Japanese text (VERY LARGE, centered, bold): \"どっち？\"\n- Sub text: \"選び方\"\n- No English text\n\nCRITICAL: The Japanese characters \"どっち？\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/0990s-1000s_which_choice.png"
+  },
+  {
+    "name": "1000s-1010s_reliable_income",
+    "prompt": "Japanese YouTube tutorial infographic slide showing stable income choice.\n\nSTYLE:\n- Background: Dark blue gradient (stability theme)\n- Text color: White with steady flow visualization\n- Design: Steady flow arrow\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Steady horizontal flow arrow with yen symbols\n- Main Japanese text (VERY LARGE, centered, bold): \"確実収入\"\n- Sub text: \"ライティング\"\n- Calendar icon showing monthly consistency\n- No English text\n\nCRITICAL: The Japanese characters \"確実収入\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1000s-1010s_reliable_income.png"
+  },
+  {
+    "name": "1023s-1033s_asset_accumulation",
+    "prompt": "Japanese YouTube tutorial infographic slide showing long-term building choice.\n\nSTYLE:\n- Background: Dark purple gradient (long-term wealth theme)\n- Text color: White with building visualization\n- Design: Building/stacking icon\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Building or stacking blocks icon showing upward growth\n- Main Japanese text (VERY LARGE, centered, bold): \"資産積上\"\n- Sub text: \"AI同人\"\n- Long-term timeline arrow\n- No English text\n\nCRITICAL: The Japanese characters \"資産積上\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1023s-1033s_asset_accumulation.png"
+  },
+  {
+    "name": "1045s-1055s_horse_compatibility",
+    "prompt": "Japanese YouTube tutorial infographic slide with horse pun message.\n\nSTYLE:\n- Background: Dark brown to gold gradient (horse theme)\n- Text color: White with playful emphasis\n- Design: Cute horse with heart\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Cute horse icon with heart symbol\n- Main Japanese text (VERY LARGE, centered, bold): \"ウマが合う\"\n- Sub text: \"馬だけに\"\n- Sparkle effects\n- No English text\n\nCRITICAL: The Japanese characters \"ウマが合う\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1045s-1055s_horse_compatibility.png"
+  },
+  {
+    "name": "1080s-1090s_both_strongest",
+    "prompt": "Japanese YouTube tutorial infographic slide showing ultimate strategy.\n\nSTYLE:\n- Background: Dark gold to bright yellow gradient (ultimate power theme)\n- Text color: White with crown/king emphasis\n- Design: Combined icons with crown\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Two icons (pen + image) combined with crown on top\n- Main Japanese text (VERY LARGE, centered, bold): \"両方最強\"\n- Sub text: \"労働+資産\"\n- King/champion icon\n- No English text\n\nCRITICAL: The Japanese characters \"両方最強\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1080s-1090s_both_strongest.png"
+  },
+  {
+    "name": "1100s-1110s_plus_1500k",
+    "prompt": "Japanese YouTube tutorial infographic slide showing major income increase.\n\nSTYLE:\n- Background: Dark gold to red gradient (major success theme)\n- Text color: White with large plus symbol\n- Design: Large income increase visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large yen symbol with \"+150万\" prominently displayed\n- Main Japanese text (VERY LARGE, centered, bold): \"+150万\"\n- Sub text: \"両方組合せ\"\n- Upward explosion/burst icon\n- No English text\n\nCRITICAL: The Japanese characters \"+150万\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1100s-1110s_plus_1500k.png"
+  },
+  {
+    "name": "1110s-1120s_summary_section",
+    "prompt": "Japanese YouTube tutorial infographic slide for summary section header.\n\nSTYLE:\n- Background: Dark purple to blue gradient (summary theme)\n- Text color: White with bold emphasis\n- Design: Summary/checklist icon\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large checklist or summary icon\n- Main Japanese text (VERY LARGE, centered, bold): \"まとめ\"\n- Sub text: \"今日の話\"\n- Document with checkmarks\n- No English text\n\nCRITICAL: The Japanese characters \"まとめ\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1110s-1120s_summary_section.png"
+  },
+  {
+    "name": "1120s-1130s_ng_summary",
+    "prompt": "Japanese YouTube tutorial infographic slide summarizing NG options.\n\nSTYLE:\n- Background: Dark red gradient (warning summary theme)\n- Text color: White with red prohibition marks\n- Design: Three prohibition symbols\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Three large red X marks in a row\n- Main Japanese text (VERY LARGE, centered, bold): \"NG副業\"\n- Sub text: \"全部時間の無駄\"\n- Waste bin or trash icon\n- No English text\n\nCRITICAL: The Japanese characters \"NG副業\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1120s-1130s_ng_summary.png"
+  },
+  {
+    "name": "1135s-1145s_ok_summary",
+    "prompt": "Japanese YouTube tutorial infographic slide summarizing recommended options.\n\nSTYLE:\n- Background: Dark blue to gold gradient (success summary theme)\n- Text color: White with green checkmarks\n- Design: Two success symbols\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Two large green checkmarks\n- Main Japanese text (VERY LARGE, centered, bold): \"おすすめ2つ\"\n- Sub text: \"ライティング+同人\"\n- Trophy or star icons\n- No English text\n\nCRITICAL: The Japanese characters \"おすすめ2つ\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1135s-1145s_ok_summary.png"
+  },
+  {
+    "name": "1155s-1165s_150x_difference",
+    "prompt": "Japanese YouTube tutorial infographic slide showing extreme difference.\n\nSTYLE:\n- Background: Dark red to gold gradient (contrast theme)\n- Text color: White with dramatic comparison\n- Design: Side-by-side comparison visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Comparison: tiny \"1万\" vs huge \"150万\"\n- Main Japanese text (VERY LARGE, centered, bold): \"150倍の差\"\n- Sub text: \"選択が全て\"\n- Large multiplication symbol \"×150\"\n- No English text\n\nCRITICAL: The Japanese characters \"150倍の差\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1155s-1165s_150x_difference.png"
+  },
+  {
+    "name": "1165s-1175s_your_choice",
+    "prompt": "Japanese YouTube tutorial infographic slide with direct question.\n\nSTYLE:\n- Background: Dark blue to bright cyan gradient (decision moment theme)\n- Text color: White with bold emphasis\n- Design: YOU at center with two diverging paths\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large \"YOU\" or person icon at center\n- Two paths diverging left and right\n- Main Japanese text (VERY LARGE, centered, bold): \"あなたの選択\"\n- Sub text: \"さぁ、決めよう\"\n- No English text\n\nCRITICAL: The Japanese characters \"あなたの選択\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1165s-1175s_your_choice.png"
+  },
+  {
+    "name": "1175s-1185s_two_bonuses",
+    "prompt": "Japanese YouTube tutorial infographic slide for CTA bonuses.\n\nSTYLE:\n- Background: Dark green to gold gradient (gift theme)\n- Text color: White with gift box emphasis\n- Design: Gift presentation\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Gift box icon with number \"2\" on it\n- Main Japanese text (VERY LARGE, centered, bold): \"特典2つ\"\n- Sub text: \"無料特典\"\n- Sparkle/ribbon effects\n- No English text\n\nCRITICAL: The Japanese characters \"特典2つ\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1175s-1185s_two_bonuses.png"
+  },
+  {
+    "name": "1185s-1195s_diagnostic_tool",
+    "prompt": "Japanese YouTube tutorial infographic slide for bonus #1.\n\nSTYLE:\n- Background: Dark cyan gradient (tool/quiz theme)\n- Text color: White with checkmark emphasis\n- Design: Checklist/quiz visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Checklist or quiz icon with checkmarks\n- Main Japanese text (VERY LARGE, centered, bold): \"診断ツール\"\n- Sub text: \"1分で診断\"\n- Mobile phone or tablet icon\n- No English text\n\nCRITICAL: The Japanese characters \"診断ツール\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1185s-1195s_diagnostic_tool.png"
+  },
+  {
+    "name": "1196s-1206s_encyclopedia",
+    "prompt": "Japanese YouTube tutorial infographic slide for bonus #2.\n\nSTYLE:\n- Background: Dark purple to blue gradient (knowledge/guide theme)\n- Text color: White with book emphasis\n- Design: Encyclopedia/guidebook visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large book or encyclopedia icon\n- Main Japanese text (VERY LARGE, centered, bold): \"大百科\"\n- Sub text: \"10種類以上\"\n- Open book with pages\n- No English text\n\nCRITICAL: The Japanese characters \"大百科\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1196s-1206s_encyclopedia.png"
+  },
+  {
+    "name": "1215s-1225s_line_registration",
+    "prompt": "Japanese YouTube tutorial infographic slide for LINE CTA.\n\nSTYLE:\n- Background: Dark green gradient (action theme)\n- Text color: White with LINE green accents\n- Design: LINE icon with downward arrow\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- LINE app icon\n- Large downward arrow pointing to description\n- Main Japanese text (VERY LARGE, centered, bold): \"LINE登録\"\n- Sub text: \"概要欄から\"\n- No English text\n\nCRITICAL: The Japanese characters \"LINE登録\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1215s-1225s_line_registration.png"
+  },
+  {
+    "name": "1225s-1235s_free_safe",
+    "prompt": "Japanese YouTube tutorial infographic slide showing trust message.\n\nSTYLE:\n- Background: Dark blue gradient (trust/safety theme)\n- Text color: White with shield/safety icon\n- Design: Safety/trust visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Shield icon with checkmark\n- Main Japanese text (VERY LARGE, centered, bold): \"無料・安心\"\n- Sub text: \"押売なし\"\n- Relaxed/smiling icon\n- No English text\n\nCRITICAL: The Japanese characters \"無料・安心\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1225s-1235s_free_safe.png"
+  },
+  {
+    "name": "1240s-1250s_choice_is_key",
+    "prompt": "Japanese YouTube tutorial infographic slide emphasizing importance of choice.\n\nSTYLE:\n- Background: Dark orange to red gradient (crucial message theme)\n- Text color: White with bold emphasis\n- Design: Pointing finger at choice\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Large pointing finger icon or emphasis mark\n- Main Japanese text (VERY LARGE, centered, bold): \"選択が命\"\n- Sub text: \"選択で決まる\"\n- Crossroads or decision point icon\n- No English text\n\nCRITICAL: The Japanese characters \"選択が命\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1240s-1250s_choice_is_key.png"
+  },
+  {
+    "name": "1244s-1254s_lets_work_together",
+    "prompt": "Japanese YouTube tutorial infographic slide with encouragement message.\n\nSTYLE:\n- Background: Dark blue to bright blue gradient (teamwork theme)\n- Text color: White with friendly emphasis\n- Design: Partnership/teamwork visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Hands joining or fist bump icon\n- Main Japanese text (VERY LARGE, centered, bold): \"一緒に頑張ろう\"\n- Sub text: \"2026年\"\n- Heart or friendship icon\n- No English text\n\nCRITICAL: The Japanese characters \"一緒に頑張ろう\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1244s-1254s_lets_work_together.png"
+  },
+  {
+    "name": "1254s-1264s_horse_earn_well",
+    "prompt": "Japanese YouTube tutorial infographic slide with final horse pun.\n\nSTYLE:\n- Background: Dark brown to gold gradient (horse pun theme)\n- Text color: White with playful emphasis\n- Design: Cute horse with money\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Cute horse icon with money/yen symbols\n- Main Japanese text (VERY LARGE, centered, bold): \"ウマく稼ぐ\"\n- Sub text: \"馬だけに\"\n- Sparkle and coin effects\n- No English text\n\nCRITICAL: The Japanese characters \"ウマく稼ぐ\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1254s-1264s_horse_earn_well.png"
+  },
+  {
+    "name": "1264s-1274s_see_you_next",
+    "prompt": "Japanese YouTube tutorial infographic slide for ending message.\n\nSTYLE:\n- Background: Dark blue to purple gradient (farewell theme)\n- Text color: White with friendly wave\n- Design: Goodbye/see you visualization\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Waving hand icon or \"see you\" gesture\n- Main Japanese text (VERY LARGE, centered, bold): \"また次回\"\n- Sub text: \"次回もお楽しみに\"\n- Smile or friendly icon\n- No English text\n\nCRITICAL: The Japanese characters \"また次回\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1264s-1274s_see_you_next.png"
+  },
+  {
+    "name": "1274s-1284s_umai_signature",
+    "prompt": "Japanese YouTube tutorial infographic slide for creator signature.\n\nSTYLE:\n- Background: Dark brown to black gradient (signature theme)\n- Text color: White with brand emphasis\n- Design: Logo/nameplate style\n- Aspect ratio: 16:9 landscape\n\nCONTENT:\n- Horse logo or silhouette\n- Main Japanese text (VERY LARGE, centered, bold): \"馬井\"\n- Sub text: \"UMAI\"\n- Signature line or stamp effect\n- No English text\n\nCRITICAL: The Japanese characters \"馬井\" must be clearly visible, large, and readable. This is the most important element.",
+    "output": "public/挿入画像/1274s-1284s_umai_signature.png"
+  }
+]

@@ -5,3 +5,47 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+output/
+
+# Large media files
+public/*.mp4
+public/*.mp3
+public/*.wav
+public/*.mov
+public/*.avi
+public/*.webm
+public/*.m4a
+public/*.ogg
+public/*.aac
+
+# AI/Editor tool configs
+.agent/
+.agents/
+.cline/
+.codebuddy/
+.codex/
+.commandcode/
+.continue/
+.crush/
+.cursor/
+.factory/
+.gemini/
+.goose/
+.junie/
+.kilocode/
+.kiro/
+.kode/
+.mcpjam/
+.mux/
+.neovate/
+.opencode/
+.openhands/
+.pi/
+.pochi/
+.qoder/
+.qwen/
+.roo/
+.trae/
+.windsurf/
+.zencoder/
+.claude/skills/gemini-image-generator/.venv/

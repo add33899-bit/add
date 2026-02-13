@@ -1,0 +1,6 @@
+{
+  "fps": 30,
+  "videoFile": "main-video.mp4",
+  "project": "34",
+  "transcriptMethod": "whisper"
+}

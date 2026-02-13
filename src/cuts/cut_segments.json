@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "original_duration_sec": 1010.0,
+    "new_duration_sec": 798.93,
+    "cut_duration_sec": 211.07,
+    "cut_percentage": 20.9,
+    "segment_count": 1
+  },
+  "segments": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 798.93,
+      "duration": 798.93,
+      "startFrame": 0,
+      "endFrame": 23968,
+      "outputStart": 0.0,
+      "outputEnd": 798.93,
+      "outputStartFrame": 0,
+      "outputEndFrame": 23968
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "description": "手動アンカーポイント設定",
+  "usage": "sentence_idは1から始まる文番号、timestampは秒",
+  "anchors": []
+}

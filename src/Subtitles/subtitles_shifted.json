@@ -1,0 +1,6743 @@
+[
+  {
+    "id": "1",
+    "startFrame": 88,
+    "endFrame": 151,
+    "text": "在宅ワーク、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "2",
+    "startFrame": 154,
+    "endFrame": 217,
+    "text": "100件応募しました。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "3",
+    "startFrame": 220,
+    "endFrame": 283,
+    "text": "返事が来たの、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "4",
+    "startFrame": 286,
+    "endFrame": 349,
+    "text": "5件だけ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "5",
+    "startFrame": 352,
+    "endFrame": 415,
+    "text": "しかも4件は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "6",
+    "startFrame": 418,
+    "endFrame": 481,
+    "text": "「今回は見送り」。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "7",
+    "startFrame": 484,
+    "endFrame": 547,
+    "text": "残り1件は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "8",
+    "startFrame": 550,
+    "endFrame": 614,
+    "text": "怪しい勧誘でした。",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "9",
+    "startFrame": 617,
+    "endFrame": 680,
+    "text": "これ、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "10",
+    "startFrame": 683,
+    "endFrame": 747,
+    "text": "僕が最初に経験したことです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "11",
+    "startFrame": 750,
+    "endFrame": 813,
+    "text": "大学中退。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "12",
+    "startFrame": 816,
+    "endFrame": 880,
+    "text": "資格なし。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "13",
+    "startFrame": 883,
+    "endFrame": 946,
+    "text": "在宅経験ゼロ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "14",
+    "startFrame": 949,
+    "endFrame": 1046,
+    "text": "そんな状態で",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "15",
+    "startFrame": 1049,
+    "endFrame": 1145,
+    "text": "在宅ワークを探し始めて",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "16",
+    "startFrame": 1148,
+    "endFrame": 1245,
+    "text": "最初の1ヶ月は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "17",
+    "startFrame": 1248,
+    "endFrame": 1345,
+    "text": "本当に地獄でした。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "18",
+    "startFrame": 1348,
+    "endFrame": 1444,
+    "text": "でも探し方を変えたら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "19",
+    "startFrame": 1447,
+    "endFrame": 1544,
+    "text": "2週間で5件の仕事が取れた。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "20",
+    "startFrame": 1547,
+    "endFrame": 1644,
+    "text": "そこから半年で",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "21",
+    "startFrame": 1647,
+    "endFrame": 1719,
+    "text": "月収40万円まで行けました。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "22",
+    "startFrame": 1722,
+    "endFrame": 1794,
+    "text": "今日はその経験と",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "23",
+    "startFrame": 1797,
+    "endFrame": 1869,
+    "text": "これまで500人以上の",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "24",
+    "startFrame": 1872,
+    "endFrame": 1944,
+    "text": "相談を受けてきた中で",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "25",
+    "startFrame": 1947,
+    "endFrame": 2019,
+    "text": "「これは当たりやすい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "26",
+    "startFrame": 2022,
+    "endFrame": 2110,
+    "text": "という方法を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "27",
+    "startFrame": 2113,
+    "endFrame": 2202,
+    "text": "2026年版で全部話します。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "28",
+    "startFrame": 2205,
+    "endFrame": 2294,
+    "text": "最初に大事なことを",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "29",
+    "startFrame": 2297,
+    "endFrame": 2385,
+    "text": "言わせてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "30",
+    "startFrame": 2388,
+    "endFrame": 2477,
+    "text": "在宅で稼ぐ方法は",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "31",
+    "startFrame": 2480,
+    "endFrame": 2541,
+    "text": "2つあります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "32",
+    "startFrame": 2544,
+    "endFrame": 2606,
+    "text": "1つ目。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "33",
+    "startFrame": 2609,
+    "endFrame": 2671,
+    "text": "求人に応募して",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "34",
+    "startFrame": 2674,
+    "endFrame": 2735,
+    "text": "仕事をもらう道。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "35",
+    "startFrame": 2738,
+    "endFrame": 2800,
+    "text": "安定志向の人向けです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "36",
+    "startFrame": 2803,
+    "endFrame": 2864,
+    "text": "月5〜20万円を",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "37",
+    "startFrame": 2867,
+    "endFrame": 2929,
+    "text": "堅実に稼ぎたい人に。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "38",
+    "startFrame": 2932,
+    "endFrame": 2994,
+    "text": "2つ目。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "39",
+    "startFrame": 2997,
+    "endFrame": 3100,
+    "text": "自分で商品を作って売る道。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "40",
+    "startFrame": 3103,
+    "endFrame": 3206,
+    "text": "収入の上限を外したい人向けです。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "41",
+    "startFrame": 3209,
+    "endFrame": 3312,
+    "text": "月30万円以上を",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "42",
+    "startFrame": 3315,
+    "endFrame": 3419,
+    "text": "目指す人に。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "43",
+    "startFrame": 3422,
+    "endFrame": 3525,
+    "text": "今日は両方話します。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "44",
+    "startFrame": 3528,
+    "endFrame": 3631,
+    "text": "前半は求人サイト10選。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "45",
+    "startFrame": 3634,
+    "endFrame": 3724,
+    "text": "後半は僕が一番おすすめする",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "46",
+    "startFrame": 3727,
+    "endFrame": 3817,
+    "text": "「自分で稼ぐ方法」。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "47",
+    "startFrame": 3820,
+    "endFrame": 3910,
+    "text": "どっちが自分に合うか",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "48",
+    "startFrame": 3913,
+    "endFrame": 4003,
+    "text": "考えながら聞いてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "49",
+    "startFrame": 4006,
+    "endFrame": 4096,
+    "text": "両方やるのもアリです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "50",
+    "startFrame": 4099,
+    "endFrame": 4148,
+    "text": "僕は今、両方やってます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "51",
+    "startFrame": 4151,
+    "endFrame": 4200,
+    "text": "ウマい在宅ワークの",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "52",
+    "startFrame": 4203,
+    "endFrame": 4252,
+    "text": "探し方を話します。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "53",
+    "startFrame": 4255,
+    "endFrame": 4304,
+    "text": "馬だけに。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "54",
+    "startFrame": 4307,
+    "endFrame": 4356,
+    "text": "こんにちは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "55",
+    "startFrame": 4359,
+    "endFrame": 4408,
+    "text": "ウマい副業チャンネルの",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "56",
+    "startFrame": 4411,
+    "endFrame": 4460,
+    "text": "馬井です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "57",
+    "startFrame": 4463,
+    "endFrame": 4512,
+    "text": "このチャンネルでは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "58",
+    "startFrame": 4515,
+    "endFrame": 4564,
+    "text": "AI副業を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "59",
+    "startFrame": 4567,
+    "endFrame": 4643,
+    "text": "スマホ1台から",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "60",
+    "startFrame": 4646,
+    "endFrame": 4721,
+    "text": "再現性重視で",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "61",
+    "startFrame": 4724,
+    "endFrame": 4800,
+    "text": "誰でも動ける形にして",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "62",
+    "startFrame": 4803,
+    "endFrame": 4878,
+    "text": "解説しています。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "63",
+    "startFrame": 4881,
+    "endFrame": 4957,
+    "text": "【危ない求人の見分け方】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "64",
+    "startFrame": 4960,
+    "endFrame": 5056,
+    "text": "サイトを紹介する前に",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "65",
+    "startFrame": 5059,
+    "endFrame": 5155,
+    "text": "絶対に知っておいてほしいことが",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "66",
+    "startFrame": 5158,
+    "endFrame": 5254,
+    "text": "あります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "67",
+    "startFrame": 5257,
+    "endFrame": 5353,
+    "text": "危ない求人の見分け方です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "68",
+    "startFrame": 5356,
+    "endFrame": 5452,
+    "text": "在宅ワークの求人には",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "69",
+    "startFrame": 5455,
+    "endFrame": 5528,
+    "text": "詐欺っぽいものが混ざってます。",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "70",
+    "startFrame": 5531,
+    "endFrame": 5603,
+    "text": "僕も最初、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "71",
+    "startFrame": 5606,
+    "endFrame": 5678,
+    "text": "引っかかりそうになりました。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "72",
+    "startFrame": 5681,
+    "endFrame": 5754,
+    "text": "この3つに当てはまったら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "73",
+    "startFrame": 5757,
+    "endFrame": 5829,
+    "text": "一度立ち止まってください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "74",
+    "startFrame": 5832,
+    "endFrame": 5904,
+    "text": "1つ目。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "75",
+    "startFrame": 5907,
+    "endFrame": 5980,
+    "text": "報酬が相場より",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "76",
+    "startFrame": 5983,
+    "endFrame": 6055,
+    "text": "明らかに高すぎる。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "77",
+    "startFrame": 6058,
+    "endFrame": 6202,
+    "text": "相場の目安を言います。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "78",
+    "startFrame": 6205,
+    "endFrame": 6349,
+    "text": "データ入力は1件10〜50円。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "79",
+    "startFrame": 6352,
+    "endFrame": 6495,
+    "text": "SNS運用は月2〜10万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "80",
+    "startFrame": 6498,
+    "endFrame": 6562,
+    "text": "動画編集は1本3,000〜1万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "81",
+    "startFrame": 6565,
+    "endFrame": 6629,
+    "text": "ライティングは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "82",
+    "startFrame": 6632,
+    "endFrame": 6695,
+    "text": "文字単価0.5〜2円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "83",
+    "startFrame": 6698,
+    "endFrame": 6762,
+    "text": "これより明らかに高い場合、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "84",
+    "startFrame": 6765,
+    "endFrame": 6829,
+    "text": "何か裏があります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "85",
+    "startFrame": 6832,
+    "endFrame": 6895,
+    "text": "「未経験で月50万円」",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "86",
+    "startFrame": 6898,
+    "endFrame": 6962,
+    "text": "みたいなのは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "87",
+    "startFrame": 6965,
+    "endFrame": 7029,
+    "text": "ほぼ確実に怪しいです。",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "88",
+    "startFrame": 7032,
+    "endFrame": 7107,
+    "text": "2つ目。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "89",
+    "startFrame": 7110,
+    "endFrame": 7185,
+    "text": "「仕事を紹介する」と言って",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "90",
+    "startFrame": 7188,
+    "endFrame": 7263,
+    "text": "お金を請求される。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "91",
+    "startFrame": 7266,
+    "endFrame": 7341,
+    "text": "「登録料3万円」",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "92",
+    "startFrame": 7344,
+    "endFrame": 7419,
+    "text": "「システム利用料5万円」",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "93",
+    "startFrame": 7422,
+    "endFrame": 7497,
+    "text": "これは100%詐欺です。",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "94",
+    "startFrame": 7500,
+    "endFrame": 7575,
+    "text": "普通の求人で",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "95",
+    "startFrame": 7578,
+    "endFrame": 7653,
+    "text": "お金を取られることはありません。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "96",
+    "startFrame": 7656,
+    "endFrame": 7742,
+    "text": "3つ目。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "97",
+    "startFrame": 7745,
+    "endFrame": 7831,
+    "text": "会社情報が薄い。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "98",
+    "startFrame": 7834,
+    "endFrame": 7919,
+    "text": "企業名がない。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "99",
+    "startFrame": 7922,
+    "endFrame": 8008,
+    "text": "住所がない。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "100",
+    "startFrame": 8011,
+    "endFrame": 8097,
+    "text": "検索しても出てこない。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "101",
+    "startFrame": 8100,
+    "endFrame": 8186,
+    "text": "こういう求人は避けてください。",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "102",
+    "startFrame": 8189,
+    "endFrame": 8274,
+    "text": "必ず企業名で検索して",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "103",
+    "startFrame": 8277,
+    "endFrame": 8336,
+    "text": "実在するか確認する。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "104",
+    "startFrame": 8339,
+    "endFrame": 8398,
+    "text": "これだけで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "105",
+    "startFrame": 8401,
+    "endFrame": 8461,
+    "text": "地雷はほぼ避けられます。",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "106",
+    "startFrame": 8464,
+    "endFrame": 8523,
+    "text": "ここで1つ補足させてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "107",
+    "startFrame": 8526,
+    "endFrame": 8585,
+    "text": "「初期費用がかかる＝詐欺」",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "108",
+    "startFrame": 8588,
+    "endFrame": 8647,
+    "text": "ではないです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "109",
+    "startFrame": 8650,
+    "endFrame": 8721,
+    "text": "さっき言った",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "110",
+    "startFrame": 8724,
+    "endFrame": 8796,
+    "text": "「仕事を紹介する代わりにお金を取る」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "111",
+    "startFrame": 8799,
+    "endFrame": 8870,
+    "text": "これは詐欺。",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "112",
+    "startFrame": 8873,
+    "endFrame": 8944,
+    "text": "でも",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "113",
+    "startFrame": 8947,
+    "endFrame": 9019,
+    "text": "「スキルを身につけるための教育投資」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "114",
+    "startFrame": 9022,
+    "endFrame": 9093,
+    "text": "これは別物です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "115",
+    "startFrame": 9096,
+    "endFrame": 9190,
+    "text": "たとえば",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "116",
+    "startFrame": 9193,
+    "endFrame": 9288,
+    "text": "動画編集を学ぶスクールとか",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "117",
+    "startFrame": 9291,
+    "endFrame": 9386,
+    "text": "ライティングの講座とか。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "118",
+    "startFrame": 9389,
+    "endFrame": 9483,
+    "text": "これは自分への投資なので",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "119",
+    "startFrame": 9486,
+    "endFrame": 9581,
+    "text": "意味があります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "120",
+    "startFrame": 9584,
+    "endFrame": 9678,
+    "text": "僕も30万円のスクールと",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "121",
+    "startFrame": 9681,
+    "endFrame": 9774,
+    "text": "50万円のスクールで勉強しました。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "122",
+    "startFrame": 9777,
+    "endFrame": 9869,
+    "text": "今年の年初も18万円の",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "123",
+    "startFrame": 9872,
+    "endFrame": 9965,
+    "text": "2DAYワークショップで勉強しました。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "124",
+    "startFrame": 9968,
+    "endFrame": 10061,
+    "text": "違いは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "125",
+    "startFrame": 10064,
+    "endFrame": 10156,
+    "text": "「何に対してお金を払うか」です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "126",
+    "startFrame": 10159,
+    "endFrame": 10240,
+    "text": "「仕事をあげる」に払うのはNG。",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "127",
+    "startFrame": 10243,
+    "endFrame": 10324,
+    "text": "「スキルを身につける」に払うのはOK。",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "128",
+    "startFrame": 10327,
+    "endFrame": 10407,
+    "text": "ここを混同しないでください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "129",
+    "startFrame": 10410,
+    "endFrame": 10491,
+    "text": "【10秒タイプ診断】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "130",
+    "startFrame": 10494,
+    "endFrame": 10575,
+    "text": "これから10個のサイトを",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "131",
+    "startFrame": 10578,
+    "endFrame": 10659,
+    "text": "4つのカテゴリに分けて紹介します。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "132",
+    "startFrame": 10662,
+    "endFrame": 10727,
+    "text": "自分がどのタイプか",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "133",
+    "startFrame": 10730,
+    "endFrame": 10796,
+    "text": "10秒で考えてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "134",
+    "startFrame": 10799,
+    "endFrame": 10864,
+    "text": "タイプA。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "135",
+    "startFrame": 10867,
+    "endFrame": 10933,
+    "text": "スキルなしで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "136",
+    "startFrame": 10936,
+    "endFrame": 11002,
+    "text": "まず経験を積みたい人。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "137",
+    "startFrame": 11005,
+    "endFrame": 11070,
+    "text": "「とにかく最初の1件が欲しい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "138",
+    "startFrame": 11073,
+    "endFrame": 11139,
+    "text": "この人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "139",
+    "startFrame": 11142,
+    "endFrame": 11207,
+    "text": "「案件数が多いサイト」を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "140",
+    "startFrame": 11210,
+    "endFrame": 11276,
+    "text": "見てください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "141",
+    "startFrame": 11279,
+    "endFrame": 11348,
+    "text": "タイプB。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "142",
+    "startFrame": 11351,
+    "endFrame": 11420,
+    "text": "安定した時給・月給が欲しい人。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "143",
+    "startFrame": 11423,
+    "endFrame": 11492,
+    "text": "「業務委託より雇用がいい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "144",
+    "startFrame": 11495,
+    "endFrame": 11564,
+    "text": "この人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "145",
+    "startFrame": 11567,
+    "endFrame": 11636,
+    "text": "「雇用型があるサイト」を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "146",
+    "startFrame": 11639,
+    "endFrame": 11708,
+    "text": "見てください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "147",
+    "startFrame": 11711,
+    "endFrame": 11775,
+    "text": "タイプC。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "148",
+    "startFrame": 11778,
+    "endFrame": 11843,
+    "text": "子育て中で",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "149",
+    "startFrame": 11846,
+    "endFrame": 11910,
+    "text": "時間の融通が欲しい人。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "150",
+    "startFrame": 11913,
+    "endFrame": 11977,
+    "text": "「週3日、1日3時間がいい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "151",
+    "startFrame": 11980,
+    "endFrame": 12045,
+    "text": "この人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "152",
+    "startFrame": 12048,
+    "endFrame": 12112,
+    "text": "「主婦・ママ特化サイト」を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "153",
+    "startFrame": 12115,
+    "endFrame": 12180,
+    "text": "見てください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "154",
+    "startFrame": 12183,
+    "endFrame": 12259,
+    "text": "タイプD。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "155",
+    "startFrame": 12262,
+    "endFrame": 12338,
+    "text": "得意なことを売って",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "156",
+    "startFrame": 12341,
+    "endFrame": 12417,
+    "text": "単価を上げたい人。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "157",
+    "startFrame": 12420,
+    "endFrame": 12496,
+    "text": "「応募じゃなくて自分で売りたい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "158",
+    "startFrame": 12499,
+    "endFrame": 12575,
+    "text": "この人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "159",
+    "startFrame": 12578,
+    "endFrame": 12654,
+    "text": "「スキル出品型サイト」を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "160",
+    "startFrame": 12657,
+    "endFrame": 12733,
+    "text": "見てください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "161",
+    "startFrame": 12736,
+    "endFrame": 12812,
+    "text": "自分のタイプ、決まりましたか？",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "162",
+    "startFrame": 12815,
+    "endFrame": 12890,
+    "text": "全部聞かなくてOKです。",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "163",
+    "startFrame": 12893,
+    "endFrame": 12968,
+    "text": "自分に合うカテゴリだけ",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "164",
+    "startFrame": 12971,
+    "endFrame": 13046,
+    "text": "集中して聞いてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "165",
+    "startFrame": 13049,
+    "endFrame": 13124,
+    "text": "ではいきます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "166",
+    "startFrame": 13127,
+    "endFrame": 13202,
+    "text": "【カテゴリA：経験を積みたい人向け】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "167",
+    "startFrame": 13205,
+    "endFrame": 13284,
+    "text": "まずはタイプA。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "168",
+    "startFrame": 13287,
+    "endFrame": 13366,
+    "text": "スキルなしで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "169",
+    "startFrame": 13369,
+    "endFrame": 13448,
+    "text": "経験を積みたい人向け。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "170",
+    "startFrame": 13451,
+    "endFrame": 13529,
+    "text": "3つ紹介します。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "171",
+    "startFrame": 13532,
+    "endFrame": 13611,
+    "text": "【1】クラウドワークス",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "172",
+    "startFrame": 13614,
+    "endFrame": 13693,
+    "text": "1つ目はクラウドワークスです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "173",
+    "startFrame": 13696,
+    "endFrame": 13758,
+    "text": "僕が最初に使ったサイト。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "174",
+    "startFrame": 13761,
+    "endFrame": 13823,
+    "text": "ここが一番、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "175",
+    "startFrame": 13826,
+    "endFrame": 13888,
+    "text": "未経験には入りやすいです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "176",
+    "startFrame": 13891,
+    "endFrame": 13983,
+    "text": "なぜかというと",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "177",
+    "startFrame": 13986,
+    "endFrame": 14078,
+    "text": "案件数が圧倒的に多い。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "178",
+    "startFrame": 14081,
+    "endFrame": 14172,
+    "text": "データ入力、アンケート、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "179",
+    "startFrame": 14175,
+    "endFrame": 14267,
+    "text": "文字起こし、ライティング、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "180",
+    "startFrame": 14270,
+    "endFrame": 14362,
+    "text": "SNS運用、動画編集。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "181",
+    "startFrame": 14365,
+    "endFrame": 14459,
+    "text": "何でもあります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "182",
+    "startFrame": 14462,
+    "endFrame": 14557,
+    "text": "未経験OKも多いので",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "183",
+    "startFrame": 14560,
+    "endFrame": 14655,
+    "text": "最初の1件が取りやすい。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "184",
+    "startFrame": 14658,
+    "endFrame": 14753,
+    "text": "稼げる目安を言います。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "185",
+    "startFrame": 14756,
+    "endFrame": 14859,
+    "text": "データ入力なら月1〜3万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "186",
+    "startFrame": 14862,
+    "endFrame": 14965,
+    "text": "ライティングなら月3〜10万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "187",
+    "startFrame": 14968,
+    "endFrame": 15072,
+    "text": "SNS運用なら月5〜15万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "188",
+    "startFrame": 15075,
+    "endFrame": 15178,
+    "text": "動画編集なら月10〜30万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "189",
+    "startFrame": 15181,
+    "endFrame": 15314,
+    "text": "スキルによって幅があります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "190",
+    "startFrame": 15317,
+    "endFrame": 15451,
+    "text": "僕の体験談を話します。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "191",
+    "startFrame": 15454,
+    "endFrame": 15587,
+    "text": "最初はデータ入力から始めました。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "192",
+    "startFrame": 15590,
+    "endFrame": 15656,
+    "text": "1件500円とかの案件。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "193",
+    "startFrame": 15659,
+    "endFrame": 15726,
+    "text": "正直、時給換算すると",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "194",
+    "startFrame": 15729,
+    "endFrame": 15795,
+    "text": "最低賃金以下でした。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "195",
+    "startFrame": 15798,
+    "endFrame": 15864,
+    "text": "でも「実績」が欲しかったから",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "196",
+    "startFrame": 15867,
+    "endFrame": 15934,
+    "text": "我慢してやった。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "197",
+    "startFrame": 15937,
+    "endFrame": 16003,
+    "text": "10件くらいこなしたら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "198",
+    "startFrame": 16006,
+    "endFrame": 16072,
+    "text": "評価が★4.8になった。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "199",
+    "startFrame": 16075,
+    "endFrame": 16159,
+    "text": "そしたら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "200",
+    "startFrame": 16162,
+    "endFrame": 16246,
+    "text": "SNS運用の案件に応募したとき",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "201",
+    "startFrame": 16249,
+    "endFrame": 16332,
+    "text": "通るようになった。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "202",
+    "startFrame": 16335,
+    "endFrame": 16419,
+    "text": "最初の実績作りには",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "203",
+    "startFrame": 16422,
+    "endFrame": 16505,
+    "text": "ここがウマい選択です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "204",
+    "startFrame": 16508,
+    "endFrame": 16575,
+    "text": "検索のコツを教えます。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "205",
+    "startFrame": 16578,
+    "endFrame": 16645,
+    "text": "「在宅」「未経験OK」",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "206",
+    "startFrame": 16648,
+    "endFrame": 16715,
+    "text": "「初心者歓迎」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "207",
+    "startFrame": 16718,
+    "endFrame": 16785,
+    "text": "この3つで検索してください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "208",
+    "startFrame": 16788,
+    "endFrame": 16855,
+    "text": "あと「固定報酬」で絞ると",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "209",
+    "startFrame": 16858,
+    "endFrame": 16925,
+    "text": "時間で消耗しにくいです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "210",
+    "startFrame": 16928,
+    "endFrame": 16987,
+    "text": "【2】ランサーズ",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "211",
+    "startFrame": 16990,
+    "endFrame": 17049,
+    "text": "2つ目はランサーズです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "212",
+    "startFrame": 17052,
+    "endFrame": 17112,
+    "text": "クラウドワークスと並ぶ",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "213",
+    "startFrame": 17115,
+    "endFrame": 17174,
+    "text": "定番サイト。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "214",
+    "startFrame": 17177,
+    "endFrame": 17236,
+    "text": "「クラウドワークスと",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "215",
+    "startFrame": 17239,
+    "endFrame": 17299,
+    "text": "何が違うの？」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "216",
+    "startFrame": 17302,
+    "endFrame": 17361,
+    "text": "よく聞かれます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "217",
+    "startFrame": 17364,
+    "endFrame": 17423,
+    "text": "正直、仕組みは似てます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "218",
+    "startFrame": 17426,
+    "endFrame": 17493,
+    "text": "でもクライアント層が",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "219",
+    "startFrame": 17496,
+    "endFrame": 17562,
+    "text": "少し違います。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "220",
+    "startFrame": 17565,
+    "endFrame": 17632,
+    "text": "クラウドワークスは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "221",
+    "startFrame": 17635,
+    "endFrame": 17701,
+    "text": "個人や小規模事業者が多い。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "222",
+    "startFrame": 17704,
+    "endFrame": 17770,
+    "text": "ランサーズは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "223",
+    "startFrame": 17773,
+    "endFrame": 17840,
+    "text": "企業案件がやや多い印象です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "224",
+    "startFrame": 17843,
+    "endFrame": 17909,
+    "text": "だから両方登録するのが",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "225",
+    "startFrame": 17912,
+    "endFrame": 17979,
+    "text": "おすすめです。",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "226",
+    "startFrame": 17982,
+    "endFrame": 18083,
+    "text": "同じ職種でも",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "227",
+    "startFrame": 18086,
+    "endFrame": 18188,
+    "text": "クラウドワークスで通らなくて",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "228",
+    "startFrame": 18191,
+    "endFrame": 18271,
+    "text": "ランサーズで通ることがある。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "229",
+    "startFrame": 18274,
+    "endFrame": 18354,
+    "text": "逆もある。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "230",
+    "startFrame": 18357,
+    "endFrame": 18413,
+    "text": "僕も両方登録してます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "231",
+    "startFrame": 18416,
+    "endFrame": 18472,
+    "text": "検索は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "232",
+    "startFrame": 18475,
+    "endFrame": 18531,
+    "text": "「在宅」「サポート」「運用」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "233",
+    "startFrame": 18534,
+    "endFrame": 18590,
+    "text": "この辺りで。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "234",
+    "startFrame": 18593,
+    "endFrame": 18649,
+    "text": "クラウドワークスと",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "235",
+    "startFrame": 18652,
+    "endFrame": 18721,
+    "text": "交互に応募すると",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "236",
+    "startFrame": 18724,
+    "endFrame": 18792,
+    "text": "返事が来る確率が上がります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "237",
+    "startFrame": 18795,
+    "endFrame": 18868,
+    "text": "【3】求人ボックス",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "238",
+    "startFrame": 18871,
+    "endFrame": 18969,
+    "text": "3つ目は求人ボックスです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "239",
+    "startFrame": 18972,
+    "endFrame": 19025,
+    "text": "これは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "240",
+    "startFrame": 19028,
+    "endFrame": 19082,
+    "text": "いろんな求人サイトを",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "241",
+    "startFrame": 19085,
+    "endFrame": 19139,
+    "text": "まとめて見られるサイト。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "242",
+    "startFrame": 19142,
+    "endFrame": 19198,
+    "text": "「どこに登録すればいいか",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "243",
+    "startFrame": 19201,
+    "endFrame": 19256,
+    "text": "わからない」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "244",
+    "startFrame": 19259,
+    "endFrame": 19342,
+    "text": "という人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "245",
+    "startFrame": 19345,
+    "endFrame": 19427,
+    "text": "まずここで全体を把握してください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "246",
+    "startFrame": 19430,
+    "endFrame": 19494,
+    "text": "メリットは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "247",
+    "startFrame": 19497,
+    "endFrame": 19561,
+    "text": "1つのサイトで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "248",
+    "startFrame": 19564,
+    "endFrame": 19628,
+    "text": "複数の求人が見られること。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "249",
+    "startFrame": 19631,
+    "endFrame": 19733,
+    "text": "Indeed、タウンワーク、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "250",
+    "startFrame": 19736,
+    "endFrame": 19838,
+    "text": "その他いろんなサイトの求人が",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "251",
+    "startFrame": 19841,
+    "endFrame": 19874,
+    "text": "まとめて出てきます。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "252",
+    "startFrame": 19877,
+    "endFrame": 19967,
+    "text": "デメリットは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "253",
+    "startFrame": 19970,
+    "endFrame": 20059,
+    "text": "情報が重複することがある点。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "254",
+    "startFrame": 20062,
+    "endFrame": 20152,
+    "text": "同じ求人が",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "255",
+    "startFrame": 20155,
+    "endFrame": 20190,
+    "text": "複数回出てくることがあります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "256",
+    "startFrame": 20193,
+    "endFrame": 20266,
+    "text": "「とりあえず全体像を知りたい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "257",
+    "startFrame": 20269,
+    "endFrame": 20341,
+    "text": "という人には便利です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "258",
+    "startFrame": 20344,
+    "endFrame": 20468,
+    "text": "検索は「在宅」「未経験」で。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "259",
+    "startFrame": 20471,
+    "endFrame": 20595,
+    "text": "気になる求人を見つけたら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "260",
+    "startFrame": 20598,
+    "endFrame": 20667,
+    "text": "元のサイトに飛んで応募してください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "261",
+    "startFrame": 20670,
+    "endFrame": 20738,
+    "text": "カテゴリAのまとめです。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "262",
+    "startFrame": 20741,
+    "endFrame": 20812,
+    "text": "経験を積みたいなら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "263",
+    "startFrame": 20815,
+    "endFrame": 20887,
+    "text": "まずクラウドワークスとランサーズ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "264",
+    "startFrame": 20890,
+    "endFrame": 20957,
+    "text": "両方登録して",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "265",
+    "startFrame": 20960,
+    "endFrame": 21027,
+    "text": "反応がいい方に寄せていく。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "266",
+    "startFrame": 21030,
+    "endFrame": 21097,
+    "text": "これがウマいやり方です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "267",
+    "startFrame": 21100,
+    "endFrame": 21257,
+    "text": "【カテゴリB：安定した収入が欲しい人向け】",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "268",
+    "startFrame": 21260,
+    "endFrame": 21354,
+    "text": "次はタイプB。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "269",
+    "startFrame": 21357,
+    "endFrame": 21451,
+    "text": "安定した時給・月給が欲しい人向け。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "270",
+    "startFrame": 21454,
+    "endFrame": 21519,
+    "text": "3つ紹介します。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "271",
+    "startFrame": 21522,
+    "endFrame": 21577,
+    "text": "【4】ハローワーク",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "272",
+    "startFrame": 21580,
+    "endFrame": 21653,
+    "text": "4つ目はハローワークです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "273",
+    "startFrame": 21656,
+    "endFrame": 21789,
+    "text": "「え、ハローワーク？」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "274",
+    "startFrame": 21792,
+    "endFrame": 21843,
+    "text": "って思いましたよね。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "275",
+    "startFrame": 21846,
+    "endFrame": 21897,
+    "text": "意外かもしれませんが",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "276",
+    "startFrame": 21900,
+    "endFrame": 21950,
+    "text": "在宅求人、あります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "277",
+    "startFrame": 21953,
+    "endFrame": 22024,
+    "text": "しかもここのメリットは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "278",
+    "startFrame": 22027,
+    "endFrame": 22098,
+    "text": "「雇用型」があること。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "279",
+    "startFrame": 22101,
+    "endFrame": 22188,
+    "text": "クラウドワークスやランサーズは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "280",
+    "startFrame": 22191,
+    "endFrame": 22279,
+    "text": "基本的に業務委託です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "281",
+    "startFrame": 22282,
+    "endFrame": 22343,
+    "text": "案件ごとの報酬。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "282",
+    "startFrame": 22346,
+    "endFrame": 22445,
+    "text": "仕事がなくなったら収入ゼロ。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "283",
+    "startFrame": 22448,
+    "endFrame": 22533,
+    "text": "でもハローワークには",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "284",
+    "startFrame": 22536,
+    "endFrame": 22620,
+    "text": "雇用契約の在宅ワークがある。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "285",
+    "startFrame": 22623,
+    "endFrame": 22721,
+    "text": "時給や月給が決まってて",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "286",
+    "startFrame": 22724,
+    "endFrame": 22822,
+    "text": "社会保険に入れるケースも多い。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "287",
+    "startFrame": 22825,
+    "endFrame": 22876,
+    "text": "「安定が欲しい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "288",
+    "startFrame": 22879,
+    "endFrame": 22931,
+    "text": "「業務委託は不安」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "289",
+    "startFrame": 22934,
+    "endFrame": 23001,
+    "text": "こういう人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "290",
+    "startFrame": 23004,
+    "endFrame": 23072,
+    "text": "ここを必ず見てください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "291",
+    "startFrame": 23075,
+    "endFrame": 23133,
+    "text": "検索は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "292",
+    "startFrame": 23136,
+    "endFrame": 23194,
+    "text": "「在宅」「テレワーク」「リモート」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "293",
+    "startFrame": 23197,
+    "endFrame": 23254,
+    "text": "この3つ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "294",
+    "startFrame": 23257,
+    "endFrame": 23312,
+    "text": "ハローワークは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "295",
+    "startFrame": 23315,
+    "endFrame": 23370,
+    "text": "ネットでも検索できます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "296",
+    "startFrame": 23373,
+    "endFrame": 23449,
+    "text": "ハローワークインターネットサービス",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "297",
+    "startFrame": 23452,
+    "endFrame": 23529,
+    "text": "で検索してみてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "298",
+    "startFrame": 23532,
+    "endFrame": 23624,
+    "text": "僕の知り合いの話をします。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "299",
+    "startFrame": 23627,
+    "endFrame": 23714,
+    "text": "40代の主婦ウマの方。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "300",
+    "startFrame": 23717,
+    "endFrame": 23776,
+    "text": "ハローワークで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "301",
+    "startFrame": 23778,
+    "endFrame": 23837,
+    "text": "カスタマーサポートの",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "302",
+    "startFrame": 23840,
+    "endFrame": 23899,
+    "text": "在宅求人を見つけた。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "303",
+    "startFrame": 23902,
+    "endFrame": 23988,
+    "text": "時給1,200円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "304",
+    "startFrame": 23991,
+    "endFrame": 24077,
+    "text": "週4日、1日5時間。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "305",
+    "startFrame": 24080,
+    "endFrame": 24161,
+    "text": "月に約9万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "306",
+    "startFrame": 24164,
+    "endFrame": 24241,
+    "text": "しかも雇用だから",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "307",
+    "startFrame": 24244,
+    "endFrame": 24321,
+    "text": "有給も社会保険もある。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "308",
+    "startFrame": 24324,
+    "endFrame": 24386,
+    "text": "「業務委託より安心できる」",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "309",
+    "startFrame": 24389,
+    "endFrame": 24452,
+    "text": "って言ってました。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "310",
+    "startFrame": 24455,
+    "endFrame": 24517,
+    "text": "【5】Indeed",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "311",
+    "startFrame": 24520,
+    "endFrame": 24582,
+    "text": "5つ目はIndeedです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "312",
+    "startFrame": 24585,
+    "endFrame": 24647,
+    "text": "求人数が",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "313",
+    "startFrame": 24650,
+    "endFrame": 24712,
+    "text": "とにかく多いです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "314",
+    "startFrame": 24715,
+    "endFrame": 24777,
+    "text": "大手企業から個人募集まで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "315",
+    "startFrame": 24780,
+    "endFrame": 24842,
+    "text": "幅広くカバーしてます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "316",
+    "startFrame": 24845,
+    "endFrame": 24907,
+    "text": "Indeedのコツは",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "317",
+    "startFrame": 24910,
+    "endFrame": 24972,
+    "text": "「条件保存」と「通知ON」です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "318",
+    "startFrame": 24975,
+    "endFrame": 25037,
+    "text": "良い求人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "319",
+    "startFrame": 25040,
+    "endFrame": 25103,
+    "text": "本当にすぐ埋まります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "320",
+    "startFrame": 25106,
+    "endFrame": 25168,
+    "text": "僕も経験あるんですが",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "321",
+    "startFrame": 25171,
+    "endFrame": 25285,
+    "text": "「いい求人見つけた」と思って",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "322",
+    "startFrame": 25288,
+    "endFrame": 25403,
+    "text": "翌日応募したら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "323",
+    "startFrame": 25406,
+    "endFrame": 25465,
+    "text": "もう締め切られてた。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "324",
+    "startFrame": 25468,
+    "endFrame": 25538,
+    "text": "だから",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "325",
+    "startFrame": 25541,
+    "endFrame": 25611,
+    "text": "条件を保存して通知をONにする。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "326",
+    "startFrame": 25614,
+    "endFrame": 25682,
+    "text": "新着が来たら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "327",
+    "startFrame": 25685,
+    "endFrame": 25752,
+    "text": "その日のうちに応募。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "328",
+    "startFrame": 25755,
+    "endFrame": 25822,
+    "text": "これだけで勝率が上がります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "329",
+    "startFrame": 25825,
+    "endFrame": 25893,
+    "text": "応募のコツも言います。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "330",
+    "startFrame": 25896,
+    "endFrame": 25964,
+    "text": "自己PRには",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "331",
+    "startFrame": 25967,
+    "endFrame": 26034,
+    "text": "具体性を入れてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "332",
+    "startFrame": 26037,
+    "endFrame": 26092,
+    "text": "ダメな例。",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "333",
+    "startFrame": 26095,
+    "endFrame": 26146,
+    "text": "「在宅ワークがしたいです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "334",
+    "startFrame": 26149,
+    "endFrame": 26200,
+    "text": "頑張ります」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "335",
+    "startFrame": 26203,
+    "endFrame": 26267,
+    "text": "これだと弱い。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "336",
+    "startFrame": 26270,
+    "endFrame": 26340,
+    "text": "良い例。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "337",
+    "startFrame": 26343,
+    "endFrame": 26412,
+    "text": "「平日9時〜15時で",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "338",
+    "startFrame": 26415,
+    "endFrame": 26485,
+    "text": "1日5時間稼働できます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "339",
+    "startFrame": 26488,
+    "endFrame": 26589,
+    "text": "チャット対応の経験があります」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "340",
+    "startFrame": 26592,
+    "endFrame": 26660,
+    "text": "具体的な数字があると",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "341",
+    "startFrame": 26663,
+    "endFrame": 26731,
+    "text": "採用されやすいです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "342",
+    "startFrame": 26734,
+    "endFrame": 26764,
+    "text": "【6】タウンワーク",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "343",
+    "startFrame": 24513,
+    "endFrame": 26869,
+    "text": "6つ目はタウンワークです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "344",
+    "startFrame": 26872,
+    "endFrame": 26923,
+    "text": "「タウンワークって",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "345",
+    "startFrame": 26926,
+    "endFrame": 26978,
+    "text": "バイトのイメージじゃない？」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "346",
+    "startFrame": 26981,
+    "endFrame": 27043,
+    "text": "そう思いますよね。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "347",
+    "startFrame": 27046,
+    "endFrame": 27118,
+    "text": "でも最近、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "348",
+    "startFrame": 27121,
+    "endFrame": 27194,
+    "text": "完全在宅の求人が増えてます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "349",
+    "startFrame": 27197,
+    "endFrame": 27238,
+    "text": "多いのは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "350",
+    "startFrame": 27241,
+    "endFrame": 27282,
+    "text": "カスタマーサポート、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "351",
+    "startFrame": 27285,
+    "endFrame": 27326,
+    "text": "チャット対応、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "352",
+    "startFrame": 27329,
+    "endFrame": 27372,
+    "text": "データ入力。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "353",
+    "startFrame": 27375,
+    "endFrame": 27521,
+    "text": "大手企業の",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "354",
+    "startFrame": 27524,
+    "endFrame": 27585,
+    "text": "在宅サポートが出ることもあります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "355",
+    "startFrame": 27588,
+    "endFrame": 27649,
+    "text": "時給1,000〜1,500円くらいが相場。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "356",
+    "startFrame": 27652,
+    "endFrame": 27701,
+    "text": "メリットは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "357",
+    "startFrame": 27704,
+    "endFrame": 27752,
+    "text": "「雇用」が多いこと。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "358",
+    "startFrame": 27755,
+    "endFrame": 27831,
+    "text": "ハローワークと同じで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "359",
+    "startFrame": 27834,
+    "endFrame": 27911,
+    "text": "業務委託じゃなくて雇用。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "360",
+    "startFrame": 27914,
+    "endFrame": 28048,
+    "text": "時給で安定したい人は",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "361",
+    "startFrame": 28051,
+    "endFrame": 28092,
+    "text": "見て損なしです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "362",
+    "startFrame": 28095,
+    "endFrame": 28135,
+    "text": "カテゴリBのまとめです。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "363",
+    "startFrame": 28138,
+    "endFrame": 28236,
+    "text": "安定した収入が欲しいなら",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "364",
+    "startFrame": 28239,
+    "endFrame": 28337,
+    "text": "ハローワーク、Indeed、タウンワーク。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "365",
+    "startFrame": 28340,
+    "endFrame": 28416,
+    "text": "特にハローワークは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "366",
+    "startFrame": 28419,
+    "endFrame": 28494,
+    "text": "雇用型が多いので",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "367",
+    "startFrame": 28497,
+    "endFrame": 28572,
+    "text": "「業務委託は不安」という人に",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "368",
+    "startFrame": 28575,
+    "endFrame": 28611,
+    "text": "おすすめです。",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "369",
+    "startFrame": 28614,
+    "endFrame": 28741,
+    "text": "【カテゴリC：子育て中のママ向け】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "370",
+    "startFrame": 28744,
+    "endFrame": 28814,
+    "text": "次はタイプC。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "371",
+    "startFrame": 28817,
+    "endFrame": 28888,
+    "text": "子育て中で",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "372",
+    "startFrame": 28891,
+    "endFrame": 28961,
+    "text": "時間の融通が欲しい人向け。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "373",
+    "startFrame": 28964,
+    "endFrame": 28994,
+    "text": "2つ紹介します。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "374",
+    "startFrame": 28995,
+    "endFrame": 29025,
+    "text": "【7】ママワークス",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "375",
+    "startFrame": 29027,
+    "endFrame": 29197,
+    "text": "7つ目はママワークスです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "376",
+    "startFrame": 29200,
+    "endFrame": 29260,
+    "text": "名前の通り",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "377",
+    "startFrame": 29263,
+    "endFrame": 29323,
+    "text": "ママ向けに特化したサイト。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "378",
+    "startFrame": 29326,
+    "endFrame": 29403,
+    "text": "ここの良いところは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "379",
+    "startFrame": 29406,
+    "endFrame": 29483,
+    "text": "「ママの事情」を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "380",
+    "startFrame": 29486,
+    "endFrame": 29563,
+    "text": "わかってくれる企業が多いこと。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "381",
+    "startFrame": 29566,
+    "endFrame": 29651,
+    "text": "「子どもが熱を出したら休みたい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "382",
+    "startFrame": 29654,
+    "endFrame": 29740,
+    "text": "「学校行事で抜けたい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "383",
+    "startFrame": 29743,
+    "endFrame": 29819,
+    "text": "こういうことが",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "384",
+    "startFrame": 29822,
+    "endFrame": 29898,
+    "text": "言いやすい環境の求人が多い。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "385",
+    "startFrame": 29901,
+    "endFrame": 29944,
+    "text": "完全リモートで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "386",
+    "startFrame": 29947,
+    "endFrame": 29989,
+    "text": "シフト自由。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "387",
+    "startFrame": 29992,
+    "endFrame": 30075,
+    "text": "1日2〜3時間OKも",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "388",
+    "startFrame": 30078,
+    "endFrame": 30161,
+    "text": "普通にあります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "389",
+    "startFrame": 30164,
+    "endFrame": 30242,
+    "text": "稼げる目安を言います。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "390",
+    "startFrame": 30245,
+    "endFrame": 30370,
+    "text": "データ入力なら月2〜5万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "391",
+    "startFrame": 30373,
+    "endFrame": 30512,
+    "text": "事務サポートなら月5〜10万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "392",
+    "startFrame": 30515,
+    "endFrame": 30646,
+    "text": "営業サポートなら月8〜15万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "393",
+    "startFrame": 30649,
+    "endFrame": 30739,
+    "text": "時間の融通が利く分、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "394",
+    "startFrame": 30742,
+    "endFrame": 30832,
+    "text": "フルタイムよりは少なめですが",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "395",
+    "startFrame": 30835,
+    "endFrame": 30910,
+    "text": "「子育てしながら」なら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "396",
+    "startFrame": 30913,
+    "endFrame": 30988,
+    "text": "十分な金額だと思います。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "397",
+    "startFrame": 30991,
+    "endFrame": 31073,
+    "text": "僕の知り合いの話をします。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "398",
+    "startFrame": 31076,
+    "endFrame": 31162,
+    "text": "30代のママウマさん。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "399",
+    "startFrame": 31165,
+    "endFrame": 31251,
+    "text": "子どもが幼稚園に行ってる間だけ",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "400",
+    "startFrame": 31254,
+    "endFrame": 31340,
+    "text": "働きたかった。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "401",
+    "startFrame": 31343,
+    "endFrame": 31415,
+    "text": "ママワークスで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "402",
+    "startFrame": 31418,
+    "endFrame": 31489,
+    "text": "事務サポートの仕事を見つけた。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "403",
+    "startFrame": 31492,
+    "endFrame": 31572,
+    "text": "平日午前だけ、1日3時間。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "404",
+    "startFrame": 31575,
+    "endFrame": 31654,
+    "text": "月に約6万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "405",
+    "startFrame": 31657,
+    "endFrame": 31716,
+    "text": "「パートに出るより",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "406",
+    "startFrame": 31719,
+    "endFrame": 31777,
+    "text": "通勤時間がない分、楽」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "407",
+    "startFrame": 31780,
+    "endFrame": 31839,
+    "text": "って言ってました。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "408",
+    "startFrame": 31842,
+    "endFrame": 31900,
+    "text": "応募のコツを言います。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "409",
+    "startFrame": 31903,
+    "endFrame": 31967,
+    "text": "「働ける時間」を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "410",
+    "startFrame": 31970,
+    "endFrame": 32033,
+    "text": "具体的に書いてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "411",
+    "startFrame": 32036,
+    "endFrame": 32160,
+    "text": "「平日午前に3時間できます」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "412",
+    "startFrame": 32163,
+    "endFrame": 32310,
+    "text": "「夜21時以降は毎日対応可能です」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "413",
+    "startFrame": 32313,
+    "endFrame": 32378,
+    "text": "こう書くと",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "414",
+    "startFrame": 32381,
+    "endFrame": 32447,
+    "text": "採用する側も判断しやすい。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "415",
+    "startFrame": 32450,
+    "endFrame": 32515,
+    "text": "採用率が上がります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "416",
+    "startFrame": 32518,
+    "endFrame": 32566,
+    "text": "【8】主婦ジョブ",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "417",
+    "startFrame": 32568,
+    "endFrame": 32666,
+    "text": "8つ目は主婦ジョブです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "418",
+    "startFrame": 32669,
+    "endFrame": 32719,
+    "text": "ここは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "419",
+    "startFrame": 32722,
+    "endFrame": 32772,
+    "text": "「まず小さく始める」に",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "420",
+    "startFrame": 32775,
+    "endFrame": 32824,
+    "text": "めちゃくちゃ強いです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "421",
+    "startFrame": 32827,
+    "endFrame": 32889,
+    "text": "短期・単発、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "422",
+    "startFrame": 32892,
+    "endFrame": 32953,
+    "text": "週3日以内、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "423",
+    "startFrame": 32956,
+    "endFrame": 33017,
+    "text": "1日3時間以内。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "424",
+    "startFrame": 33020,
+    "endFrame": 33081,
+    "text": "こういう求人が多い。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "425",
+    "startFrame": 33084,
+    "endFrame": 33168,
+    "text": "「いきなり長期は不安」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "426",
+    "startFrame": 33171,
+    "endFrame": 33256,
+    "text": "「まず在宅ワークの流れを知りたい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "427",
+    "startFrame": 33259,
+    "endFrame": 33344,
+    "text": "こういう人に向いてます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "428",
+    "startFrame": 33347,
+    "endFrame": 33418,
+    "text": "最初の1件で",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "429",
+    "startFrame": 33421,
+    "endFrame": 33493,
+    "text": "「あ、こうやって進むのか」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "430",
+    "startFrame": 33496,
+    "endFrame": 33568,
+    "text": "と流れがわかると",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "431",
+    "startFrame": 33571,
+    "endFrame": 33615,
+    "text": "次の案件が",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "432",
+    "startFrame": 33618,
+    "endFrame": 33662,
+    "text": "取りやすくなります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "433",
+    "startFrame": 33665,
+    "endFrame": 33804,
+    "text": "いきなり長期より",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "434",
+    "startFrame": 33807,
+    "endFrame": 33840,
+    "text": "ここで慣れるのもアリです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "435",
+    "startFrame": 33843,
+    "endFrame": 33877,
+    "text": "カテゴリCのまとめです。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "436",
+    "startFrame": 33880,
+    "endFrame": 33969,
+    "text": "子育て中で融通が欲しいなら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "437",
+    "startFrame": 33972,
+    "endFrame": 34060,
+    "text": "ママワークスと主婦ジョブ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "438",
+    "startFrame": 34063,
+    "endFrame": 34134,
+    "text": "特にママワークスは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "439",
+    "startFrame": 34137,
+    "endFrame": 34207,
+    "text": "「ママの事情」をわかってくれる",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "440",
+    "startFrame": 34210,
+    "endFrame": 34281,
+    "text": "企業が多いのでおすすめです。",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "441",
+    "startFrame": 34284,
+    "endFrame": 34373,
+    "text": "【カテゴリD：スキルを売りたい人向け】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "442",
+    "startFrame": 34376,
+    "endFrame": 34466,
+    "text": "最後はタイプD。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "443",
+    "startFrame": 34469,
+    "endFrame": 34558,
+    "text": "得意なことを売って",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "444",
+    "startFrame": 34561,
+    "endFrame": 34650,
+    "text": "単価を上げたい人向け。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "445",
+    "startFrame": 34653,
+    "endFrame": 34729,
+    "text": "2つ紹介します。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "446",
+    "startFrame": 34732,
+    "endFrame": 34768,
+    "text": "【9】ココナラ",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "447",
+    "startFrame": 34771,
+    "endFrame": 34836,
+    "text": "9つ目はココナラです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "448",
+    "startFrame": 34839,
+    "endFrame": 34904,
+    "text": "ここは他と",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "449",
+    "startFrame": 34907,
+    "endFrame": 34973,
+    "text": "ちょっと違います。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "450",
+    "startFrame": 34976,
+    "endFrame": 35046,
+    "text": "「応募する」んじゃなくて",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "451",
+    "startFrame": 35049,
+    "endFrame": 35120,
+    "text": "「出品する」サイトです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "452",
+    "startFrame": 35123,
+    "endFrame": 35189,
+    "text": "自分のスキルを",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "453",
+    "startFrame": 35192,
+    "endFrame": 35258,
+    "text": "商品として出品する。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "454",
+    "startFrame": 35261,
+    "endFrame": 35344,
+    "text": "買いたい人が買う。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "455",
+    "startFrame": 35347,
+    "endFrame": 35397,
+    "text": "この仕組みです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "456",
+    "startFrame": 35400,
+    "endFrame": 35467,
+    "text": "出品できるものは",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "457",
+    "startFrame": 35470,
+    "endFrame": 35537,
+    "text": "本当に何でもあります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "458",
+    "startFrame": 35540,
+    "endFrame": 35592,
+    "text": "ライティング代行。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "459",
+    "startFrame": 35595,
+    "endFrame": 35651,
+    "text": "データ整理。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "460",
+    "startFrame": 35654,
+    "endFrame": 35709,
+    "text": "画像作成。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "461",
+    "startFrame": 35712,
+    "endFrame": 35777,
+    "text": "動画編集。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "462",
+    "startFrame": 35780,
+    "endFrame": 35851,
+    "text": "SNS運用代行。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "463",
+    "startFrame": 35854,
+    "endFrame": 35906,
+    "text": "資格がなくても",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "464",
+    "startFrame": 35909,
+    "endFrame": 35961,
+    "text": "「できること」を",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "465",
+    "startFrame": 35964,
+    "endFrame": 36011,
+    "text": "商品にできます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "466",
+    "startFrame": 36014,
+    "endFrame": 36061,
+    "text": "さらに便利なのが",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "467",
+    "startFrame": 36064,
+    "endFrame": 36112,
+    "text": "「リクエストボード」。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "468",
+    "startFrame": 36115,
+    "endFrame": 36189,
+    "text": "これは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "469",
+    "startFrame": 36192,
+    "endFrame": 36267,
+    "text": "「こういう仕事を依頼したい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "470",
+    "startFrame": 36270,
+    "endFrame": 36345,
+    "text": "という募集板。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "471",
+    "startFrame": 36348,
+    "endFrame": 36386,
+    "text": "ここに応募することもできます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "472",
+    "startFrame": 36389,
+    "endFrame": 36426,
+    "text": "待つだけじゃなくて",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "473",
+    "startFrame": 36429,
+    "endFrame": 36466,
+    "text": "取りに行ける。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "474",
+    "startFrame": 36469,
+    "endFrame": 36577,
+    "text": "これがココナラの強みです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "475",
+    "startFrame": 36580,
+    "endFrame": 36688,
+    "text": "稼げる目安を言います。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "476",
+    "startFrame": 36691,
+    "endFrame": 36792,
+    "text": "最初は1件500〜1,000円くらい",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "477",
+    "startFrame": 36795,
+    "endFrame": 36896,
+    "text": "から始める人が多い。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "478",
+    "startFrame": 36899,
+    "endFrame": 36973,
+    "text": "レビューが5件くらいたまると",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "479",
+    "startFrame": 36976,
+    "endFrame": 37050,
+    "text": "単価を上げられます。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "480",
+    "startFrame": 37053,
+    "endFrame": 37127,
+    "text": "月5〜20万円稼いでる人も",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "481",
+    "startFrame": 37130,
+    "endFrame": 37179,
+    "text": "普通にいます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "482",
+    "startFrame": 37182,
+    "endFrame": 37231,
+    "text": "コツは",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "483",
+    "startFrame": 37234,
+    "endFrame": 37283,
+    "text": "「ジャンルを絞る」こと。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "484",
+    "startFrame": 37286,
+    "endFrame": 37354,
+    "text": "「何でもできます」は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "485",
+    "startFrame": 37357,
+    "endFrame": 37424,
+    "text": "売れません。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "486",
+    "startFrame": 37427,
+    "endFrame": 37495,
+    "text": "「Instagram投稿作成専門」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "487",
+    "startFrame": 37498,
+    "endFrame": 37550,
+    "text": "「YouTube台本専門」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "488",
+    "startFrame": 37553,
+    "endFrame": 37604,
+    "text": "こうやって絞ると",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "489",
+    "startFrame": 37607,
+    "endFrame": 37659,
+    "text": "刺さりやすくなります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "490",
+    "startFrame": 37662,
+    "endFrame": 37779,
+    "text": "【10】オンラインサロン内の求人",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "491",
+    "startFrame": 37782,
+    "endFrame": 37899,
+    "text": "10個目は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "492",
+    "startFrame": 37902,
+    "endFrame": 37967,
+    "text": "オンラインサロン内の求人です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "493",
+    "startFrame": 37970,
+    "endFrame": 38036,
+    "text": "これ、見落とされがちですが",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "494",
+    "startFrame": 38039,
+    "endFrame": 38115,
+    "text": "かなり強いです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "495",
+    "startFrame": 38118,
+    "endFrame": 38194,
+    "text": "オンラインサロンって",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "496",
+    "startFrame": 38197,
+    "endFrame": 38277,
+    "text": "月額がかかりますよね。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "497",
+    "startFrame": 38280,
+    "endFrame": 38359,
+    "text": "でもその分、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "498",
+    "startFrame": 38362,
+    "endFrame": 38417,
+    "text": "普通の求人サイトにはない",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "499",
+    "startFrame": 38420,
+    "endFrame": 38474,
+    "text": "「紹介案件」が流れてきます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "500",
+    "startFrame": 38477,
+    "endFrame": 38532,
+    "text": "しかも",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "501",
+    "startFrame": 38535,
+    "endFrame": 38589,
+    "text": "サロン内で実績を作ると",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "502",
+    "startFrame": 38592,
+    "endFrame": 38679,
+    "text": "次の案件を紹介されやすい。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "503",
+    "startFrame": 38682,
+    "endFrame": 38768,
+    "text": "「この人、ちゃんと仕事してくれた」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "504",
+    "startFrame": 38771,
+    "endFrame": 38816,
+    "text": "となったら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "505",
+    "startFrame": 38819,
+    "endFrame": 38863,
+    "text": "「じゃあ次もお願い」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "506",
+    "startFrame": 38866,
+    "endFrame": 38911,
+    "text": "となりやすいんです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "507",
+    "startFrame": 38914,
+    "endFrame": 39032,
+    "text": "ただし注意。",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "508",
+    "startFrame": 39035,
+    "endFrame": 39153,
+    "text": "サロンは玉石混交です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "509",
+    "startFrame": 39156,
+    "endFrame": 39216,
+    "text": "怪しいサロンもあります。",
+    "style": "warning",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "510",
+    "startFrame": 39219,
+    "endFrame": 39280,
+    "text": "見極めるポイントを言います。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "511",
+    "startFrame": 39283,
+    "endFrame": 39330,
+    "text": "1つ目。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "512",
+    "startFrame": 39333,
+    "endFrame": 39381,
+    "text": "運営者の実績が見える。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "513",
+    "startFrame": 39384,
+    "endFrame": 39431,
+    "text": "2つ目。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "514",
+    "startFrame": 39434,
+    "endFrame": 39481,
+    "text": "雰囲気が健全。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "515",
+    "startFrame": 39484,
+    "endFrame": 39562,
+    "text": "煽りや誇大広告がない。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "516",
+    "startFrame": 39565,
+    "endFrame": 39643,
+    "text": "3つ目。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "517",
+    "startFrame": 39646,
+    "endFrame": 39724,
+    "text": "返金ポリシーや規約が明確。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "518",
+    "startFrame": 39727,
+    "endFrame": 39829,
+    "text": "この3つをチェックしてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "519",
+    "startFrame": 39832,
+    "endFrame": 39935,
+    "text": "ちなみに",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "520",
+    "startFrame": 39938,
+    "endFrame": 40000,
+    "text": "僕自身もスクールを運営してます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "521",
+    "startFrame": 40003,
+    "endFrame": 40066,
+    "text": "もし興味があれば",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "522",
+    "startFrame": 40069,
+    "endFrame": 40135,
+    "text": "公式ラインでお問い合わせください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "523",
+    "startFrame": 40138,
+    "endFrame": 40203,
+    "text": "ただしこれは有料です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "524",
+    "startFrame": 40206,
+    "endFrame": 40319,
+    "text": "お金をかけずに始めたい人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "525",
+    "startFrame": 40322,
+    "endFrame": 40436,
+    "text": "今日紹介した",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "526",
+    "startFrame": 40439,
+    "endFrame": 40502,
+    "text": "無料のサイトから始めてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "527",
+    "startFrame": 40505,
+    "endFrame": 40569,
+    "text": "どっちが正解とかじゃなくて",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "528",
+    "startFrame": 40572,
+    "endFrame": 40659,
+    "text": "自分に合う方を選んでください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "529",
+    "startFrame": 40662,
+    "endFrame": 40750,
+    "text": "カテゴリDのまとめです。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "530",
+    "startFrame": 40753,
+    "endFrame": 40822,
+    "text": "スキルを売りたいなら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "531",
+    "startFrame": 40825,
+    "endFrame": 40895,
+    "text": "ココナラ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "532",
+    "startFrame": 40898,
+    "endFrame": 40968,
+    "text": "学びながら案件も欲しいなら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "533",
+    "startFrame": 40971,
+    "endFrame": 41039,
+    "text": "オンラインサロン。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "534",
+    "startFrame": 41042,
+    "endFrame": 41109,
+    "text": "特にココナラは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "535",
+    "startFrame": 41112,
+    "endFrame": 41200,
+    "text": "無料で始められるので",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "536",
+    "startFrame": 41203,
+    "endFrame": 41290,
+    "text": "「自分で売る」を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "537",
+    "startFrame": 41293,
+    "endFrame": 41340,
+    "text": "試してみたい人におすすめです。",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "538",
+    "startFrame": 41343,
+    "endFrame": 41390,
+    "text": "【10選のまとめ】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "539",
+    "startFrame": 41393,
+    "endFrame": 41440,
+    "text": "ここで10個を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "540",
+    "startFrame": 41443,
+    "endFrame": 41490,
+    "text": "整理します。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "541",
+    "startFrame": 41493,
+    "endFrame": 41540,
+    "text": "【カテゴリ別まとめ】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "542",
+    "startFrame": 41543,
+    "endFrame": 41619,
+    "text": "経験を積みたい人：",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "543",
+    "startFrame": 41622,
+    "endFrame": 41699,
+    "text": "クラウドワークス、ランサーズ、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "544",
+    "startFrame": 41702,
+    "endFrame": 41772,
+    "text": "求人ボックス",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "545",
+    "startFrame": 41775,
+    "endFrame": 41844,
+    "text": "安定した収入が欲しい人：",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "546",
+    "startFrame": 41847,
+    "endFrame": 41958,
+    "text": "ハローワーク、Indeed、タウンワーク",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "547",
+    "startFrame": 41961,
+    "endFrame": 42029,
+    "text": "子育て中のママ：",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "548",
+    "startFrame": 42032,
+    "endFrame": 42100,
+    "text": "ママワークス、主婦ジョブ",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "549",
+    "startFrame": 42103,
+    "endFrame": 42173,
+    "text": "スキルを売りたい人：",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "550",
+    "startFrame": 42176,
+    "endFrame": 42247,
+    "text": "ココナラ、オンラインサロン",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "551",
+    "startFrame": 42250,
+    "endFrame": 42311,
+    "text": "【迷ったらこれ】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "552",
+    "startFrame": 42314,
+    "endFrame": 42375,
+    "text": "「とりあえず1つ選んで」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "553",
+    "startFrame": 42378,
+    "endFrame": 42439,
+    "text": "と言われたら",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "554",
+    "startFrame": 42442,
+    "endFrame": 42502,
+    "text": "僕はクラウドワークスを",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "555",
+    "startFrame": 42505,
+    "endFrame": 42566,
+    "text": "おすすめします。",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "556",
+    "startFrame": 42569,
+    "endFrame": 42699,
+    "text": "理由は3つ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "557",
+    "startFrame": 42702,
+    "endFrame": 42759,
+    "text": "案件数が多い。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "558",
+    "startFrame": 42762,
+    "endFrame": 42820,
+    "text": "未経験OKが多い。",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "559",
+    "startFrame": 42823,
+    "endFrame": 42880,
+    "text": "実績を作りやすい。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "560",
+    "startFrame": 42883,
+    "endFrame": 42939,
+    "text": "まずここで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "561",
+    "startFrame": 42942,
+    "endFrame": 42998,
+    "text": "最初の1件を取る。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "562",
+    "startFrame": 43001,
+    "endFrame": 43057,
+    "text": "そこから広げていく。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "563",
+    "startFrame": 43060,
+    "endFrame": 43143,
+    "text": "これがウマいルートです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "564",
+    "startFrame": 43146,
+    "endFrame": 43228,
+    "text": "【後半：自分で稼ぐ道】",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "565",
+    "startFrame": 43231,
+    "endFrame": 43297,
+    "text": "ここまでが",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "566",
+    "startFrame": 43300,
+    "endFrame": 43365,
+    "text": "「求人に応募する道」でした。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "567",
+    "startFrame": 43368,
+    "endFrame": 43434,
+    "text": "ここからは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "568",
+    "startFrame": 43437,
+    "endFrame": 43503,
+    "text": "「自分で稼ぐ道」を話します。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "569",
+    "startFrame": 43506,
+    "endFrame": 43596,
+    "text": "正直に言います。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "570",
+    "startFrame": 43599,
+    "endFrame": 43689,
+    "text": "求人サイトで稼ぐのは",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "571",
+    "startFrame": 43692,
+    "endFrame": 43748,
+    "text": "悪くない選択です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "572",
+    "startFrame": 43751,
+    "endFrame": 43806,
+    "text": "でも1つだけ",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "573",
+    "startFrame": 43809,
+    "endFrame": 43864,
+    "text": "限界があります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "574",
+    "startFrame": 43867,
+    "endFrame": 43919,
+    "text": "それは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "575",
+    "startFrame": 43922,
+    "endFrame": 43974,
+    "text": "「働いた時間の分しか",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "576",
+    "startFrame": 43977,
+    "endFrame": 44028,
+    "text": "稼げない」こと。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "577",
+    "startFrame": 44031,
+    "endFrame": 44167,
+    "text": "時給1,000円なら",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "578",
+    "startFrame": 44170,
+    "endFrame": 44307,
+    "text": "100時間働いて10万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "579",
+    "startFrame": 44310,
+    "endFrame": 44367,
+    "text": "200時間働いて20万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "580",
+    "startFrame": 44370,
+    "endFrame": 44428,
+    "text": "時間を売ってる限り",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "581",
+    "startFrame": 44431,
+    "endFrame": 44489,
+    "text": "収入には上限があります。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "582",
+    "startFrame": 44492,
+    "endFrame": 44583,
+    "text": "僕が今",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "583",
+    "startFrame": 44586,
+    "endFrame": 44678,
+    "text": "一番おすすめしてるのは",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "584",
+    "startFrame": 44681,
+    "endFrame": 44773,
+    "text": "この上限を外す方法です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "585",
+    "startFrame": 44776,
+    "endFrame": 44861,
+    "text": "「自分で商品を作って売る」道。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "586",
+    "startFrame": 44864,
+    "endFrame": 44949,
+    "text": "具体的には",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "587",
+    "startFrame": 44952,
+    "endFrame": 45032,
+    "text": "AI同人販売です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "588",
+    "startFrame": 45035,
+    "endFrame": 45116,
+    "text": "【AI同人販売とは】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "589",
+    "startFrame": 45119,
+    "endFrame": 45196,
+    "text": "AI同人販売は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "590",
+    "startFrame": 45199,
+    "endFrame": 45276,
+    "text": "AIで作品を作って",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "591",
+    "startFrame": 45279,
+    "endFrame": 45356,
+    "text": "DLsiteやFANZAで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "592",
+    "startFrame": 45359,
+    "endFrame": 45436,
+    "text": "販売する方法です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "593",
+    "startFrame": 45439,
+    "endFrame": 45511,
+    "text": "最大のメリットは",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "594",
+    "startFrame": 45514,
+    "endFrame": 45586,
+    "text": "「作品が資産になる」こと。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "595",
+    "startFrame": 45589,
+    "endFrame": 45680,
+    "text": "求人サイトの仕事は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "596",
+    "startFrame": 45683,
+    "endFrame": 45775,
+    "text": "働いた時間だけ収入になる。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "597",
+    "startFrame": 45778,
+    "endFrame": 45843,
+    "text": "でもAI同人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "598",
+    "startFrame": 45846,
+    "endFrame": 45912,
+    "text": "一度作った作品が",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "599",
+    "startFrame": 45915,
+    "endFrame": 45980,
+    "text": "売れ続ける。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "600",
+    "startFrame": 45983,
+    "endFrame": 46040,
+    "text": "寝てる間も",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "601",
+    "startFrame": 46043,
+    "endFrame": 46101,
+    "text": "遊んでる間も",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "602",
+    "startFrame": 46104,
+    "endFrame": 46161,
+    "text": "売上が入る。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "603",
+    "startFrame": 46164,
+    "endFrame": 46219,
+    "text": "これが「仕組みで稼ぐ」",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "604",
+    "startFrame": 46222,
+    "endFrame": 46277,
+    "text": "ということです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "605",
+    "startFrame": 46280,
+    "endFrame": 46361,
+    "text": "【いくら稼げるのか】",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "606",
+    "startFrame": 46364,
+    "endFrame": 46444,
+    "text": "具体的な数字を話します。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "607",
+    "startFrame": 46447,
+    "endFrame": 46544,
+    "text": "僕の紹介で始めた人の例。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "608",
+    "startFrame": 46547,
+    "endFrame": 46611,
+    "text": "30代の会社員ウマ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "609",
+    "startFrame": 46614,
+    "endFrame": 46679,
+    "text": "パソコン購入から",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "610",
+    "startFrame": 46682,
+    "endFrame": 46747,
+    "text": "スタートしました。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "611",
+    "startFrame": 46750,
+    "endFrame": 46849,
+    "text": "1ヶ月目は3万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "612",
+    "startFrame": 46852,
+    "endFrame": 46950,
+    "text": "3ヶ月目で8万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "613",
+    "startFrame": 46953,
+    "endFrame": 47120,
+    "text": "半年後には月15万円まで",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "614",
+    "startFrame": 47123,
+    "endFrame": 47210,
+    "text": "伸びました。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "615",
+    "startFrame": 47213,
+    "endFrame": 47300,
+    "text": "今は本業と合わせて",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "616",
+    "startFrame": 47303,
+    "endFrame": 47367,
+    "text": "月収50万円を超えてます。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "617",
+    "startFrame": 47370,
+    "endFrame": 47434,
+    "text": "別の例。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "618",
+    "startFrame": 47437,
+    "endFrame": 47572,
+    "text": "20代のフリーターウマ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "619",
+    "startFrame": 47575,
+    "endFrame": 47710,
+    "text": "1年間で30作品を出して",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "620",
+    "startFrame": 47713,
+    "endFrame": 47750,
+    "text": "月の売上が10〜20万円。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "621",
+    "startFrame": 47752,
+    "endFrame": 47789,
+    "text": "「会社員の給料より",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "622",
+    "startFrame": 47792,
+    "endFrame": 47829,
+    "text": "稼げるようになった」",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "623",
+    "startFrame": 47832,
+    "endFrame": 47868,
+    "text": "と言ってました。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "624",
+    "startFrame": 47871,
+    "endFrame": 47951,
+    "text": "【向いている人・向いていない人】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "625",
+    "startFrame": 47954,
+    "endFrame": 48040,
+    "text": "ここは正直に言います。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "626",
+    "startFrame": 48043,
+    "endFrame": 48129,
+    "text": "AI同人販売は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "627",
+    "startFrame": 48132,
+    "endFrame": 48218,
+    "text": "全員に向いてるわけじゃないです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "628",
+    "startFrame": 48221,
+    "endFrame": 48285,
+    "text": "向いている人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "629",
+    "startFrame": 48288,
+    "endFrame": 48352,
+    "text": "コツコツ作品を",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "630",
+    "startFrame": 48355,
+    "endFrame": 48420,
+    "text": "作り続けられる人。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "631",
+    "startFrame": 48423,
+    "endFrame": 48482,
+    "text": "すぐに結果が出なくても",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "632",
+    "startFrame": 48485,
+    "endFrame": 48544,
+    "text": "焦らない人。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "633",
+    "startFrame": 48547,
+    "endFrame": 48605,
+    "text": "アダルト系に",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "634",
+    "startFrame": 48608,
+    "endFrame": 48667,
+    "text": "抵抗がない人。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "635",
+    "startFrame": 48670,
+    "endFrame": 48753,
+    "text": "向いていない人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "636",
+    "startFrame": 48756,
+    "endFrame": 48839,
+    "text": "すぐに安定収入が欲しい人。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "637",
+    "startFrame": 48842,
+    "endFrame": 48935,
+    "text": "作品を作るのが苦手な人。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "638",
+    "startFrame": 48938,
+    "endFrame": 49031,
+    "text": "継続が苦手な人。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "639",
+    "startFrame": 49034,
+    "endFrame": 49119,
+    "text": "求人サイトの仕事と比べると",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "640",
+    "startFrame": 49122,
+    "endFrame": 49206,
+    "text": "リスクはあります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "641",
+    "startFrame": 49209,
+    "endFrame": 49283,
+    "text": "最初の1〜2ヶ月は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "642",
+    "startFrame": 49286,
+    "endFrame": 49361,
+    "text": "ほとんど売れないかもしれない。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "643",
+    "startFrame": 49364,
+    "endFrame": 49430,
+    "text": "でも続けていけば",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "644",
+    "startFrame": 49433,
+    "endFrame": 49499,
+    "text": "資産が積み上がっていく。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "645",
+    "startFrame": 49502,
+    "endFrame": 49603,
+    "text": "「収入の上限を外したい」",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "646",
+    "startFrame": 49606,
+    "endFrame": 49662,
+    "text": "「資産を作りたい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "647",
+    "startFrame": 49665,
+    "endFrame": 49798,
+    "text": "「時間を売る働き方から抜け出したい」",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "648",
+    "startFrame": 49801,
+    "endFrame": 49852,
+    "text": "こういう人には",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "649",
+    "startFrame": 49855,
+    "endFrame": 49906,
+    "text": "ウマい選択肢です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "650",
+    "startFrame": 49909,
+    "endFrame": 49995,
+    "text": "【求人サイトとの組み合わせ】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "651",
+    "startFrame": 49998,
+    "endFrame": 50057,
+    "text": "ちなみに",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "652",
+    "startFrame": 50060,
+    "endFrame": 50120,
+    "text": "「どっちか」じゃなくて",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "653",
+    "startFrame": 50123,
+    "endFrame": 50182,
+    "text": "「両方」もアリです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "654",
+    "startFrame": 50185,
+    "endFrame": 50271,
+    "text": "僕は今、両方やってます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "655",
+    "startFrame": 50274,
+    "endFrame": 50351,
+    "text": "求人サイトで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "656",
+    "startFrame": 50354,
+    "endFrame": 50432,
+    "text": "安定収入を確保しながら",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "657",
+    "startFrame": 50435,
+    "endFrame": 50502,
+    "text": "AI同人販売で",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "658",
+    "startFrame": 50505,
+    "endFrame": 50571,
+    "text": "資産を積み上げる。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "659",
+    "startFrame": 50574,
+    "endFrame": 50641,
+    "text": "この組み合わせが",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "660",
+    "startFrame": 50644,
+    "endFrame": 50711,
+    "text": "一番安心感があります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "661",
+    "startFrame": 50714,
+    "endFrame": 50764,
+    "text": "【まとめ】",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "662",
+    "startFrame": 50767,
+    "endFrame": 50815,
+    "text": "今日の内容を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "663",
+    "startFrame": 50818,
+    "endFrame": 50865,
+    "text": "まとめます。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "664",
+    "startFrame": 50868,
+    "endFrame": 50973,
+    "text": "在宅で稼ぐ方法は2つ。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "665",
+    "startFrame": 50976,
+    "endFrame": 51036,
+    "text": "1つ目は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "666",
+    "startFrame": 51039,
+    "endFrame": 51099,
+    "text": "求人に応募する道。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "667",
+    "startFrame": 51102,
+    "endFrame": 51218,
+    "text": "安定志向の人向け。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "668",
+    "startFrame": 51221,
+    "endFrame": 51293,
+    "text": "クラウドワークス、ランサーズ、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "669",
+    "startFrame": 51296,
+    "endFrame": 51414,
+    "text": "ハローワーク、Indeed、タウンワーク、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "670",
+    "startFrame": 51417,
+    "endFrame": 51504,
+    "text": "ママワークス、主婦ジョブ、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "671",
+    "startFrame": 51507,
+    "endFrame": 51567,
+    "text": "求人ボックス、ココナラ、",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "672",
+    "startFrame": 51570,
+    "endFrame": 51630,
+    "text": "オンラインサロン。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "673",
+    "startFrame": 51633,
+    "endFrame": 51714,
+    "text": "この10個を紹介しました。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "674",
+    "startFrame": 51717,
+    "endFrame": 51773,
+    "text": "2つ目は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "675",
+    "startFrame": 51776,
+    "endFrame": 51833,
+    "text": "自分で稼ぐ道。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "676",
+    "startFrame": 51836,
+    "endFrame": 51957,
+    "text": "収入の上限を外したい人向け。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "677",
+    "startFrame": 51960,
+    "endFrame": 52078,
+    "text": "AI同人販売を紹介しました。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "678",
+    "startFrame": 52081,
+    "endFrame": 52198,
+    "text": "どっちが正解とかじゃないです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "679",
+    "startFrame": 52201,
+    "endFrame": 52295,
+    "text": "自分に合う方を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "680",
+    "startFrame": 52298,
+    "endFrame": 52337,
+    "text": "選んでください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "681",
+    "startFrame": 52340,
+    "endFrame": 52378,
+    "text": "両方やるのもアリ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "682",
+    "startFrame": 52381,
+    "endFrame": 52452,
+    "text": "僕は両方やってます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "683",
+    "startFrame": 52455,
+    "endFrame": 52506,
+    "text": "最後に",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "684",
+    "startFrame": 52509,
+    "endFrame": 52559,
+    "text": "今日やることを決めましょう。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "685",
+    "startFrame": 52562,
+    "endFrame": 52643,
+    "text": "1つだけでいいです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "686",
+    "startFrame": 52646,
+    "endFrame": 52756,
+    "text": "求人サイトを試したい人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "687",
+    "startFrame": 52759,
+    "endFrame": 52840,
+    "text": "クラウドワークスに登録して",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "688",
+    "startFrame": 52843,
+    "endFrame": 52952,
+    "text": "「在宅」で検索してみてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "689",
+    "startFrame": 52955,
+    "endFrame": 53039,
+    "text": "気になる案件を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "690",
+    "startFrame": 53042,
+    "endFrame": 53123,
+    "text": "3件ブックマークするだけでOK。",
+    "style": "success",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "691",
+    "startFrame": 53126,
+    "endFrame": 53188,
+    "text": "応募はしなくていい。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "692",
+    "startFrame": 53191,
+    "endFrame": 53248,
+    "text": "まず「どんな仕事があるか」を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "693",
+    "startFrame": 53251,
+    "endFrame": 53307,
+    "text": "見るだけ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "694",
+    "startFrame": 53310,
+    "endFrame": 53374,
+    "text": "10分で終わります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "695",
+    "startFrame": 53377,
+    "endFrame": 53495,
+    "text": "自分で稼ぐ道が気になる人は",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "696",
+    "startFrame": 53498,
+    "endFrame": 53589,
+    "text": "DLsiteで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "697",
+    "startFrame": 53592,
+    "endFrame": 53643,
+    "text": "売れてる作品を10個見てください。",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "698",
+    "startFrame": 53646,
+    "endFrame": 53700,
+    "text": "「どんな作品が売れてるのか」を",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "699",
+    "startFrame": 53703,
+    "endFrame": 53757,
+    "text": "見るだけ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "700",
+    "startFrame": 53760,
+    "endFrame": 53833,
+    "text": "これも10分で終わります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "701",
+    "startFrame": 53836,
+    "endFrame": 53892,
+    "text": "どっちでもいいです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "702",
+    "startFrame": 53895,
+    "endFrame": 54004,
+    "text": "1つだけやってみてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "703",
+    "startFrame": 54007,
+    "endFrame": 54116,
+    "text": "この10分を踏み出すかどうかで",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "704",
+    "startFrame": 54119,
+    "endFrame": 54228,
+    "text": "3ヶ月後の結果が変わります。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "705",
+    "startFrame": 54231,
+    "endFrame": 54339,
+    "text": "早く動いた人から",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "706",
+    "startFrame": 54342,
+    "endFrame": 54409,
+    "text": "ウマみを味わえます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "707",
+    "startFrame": 54412,
+    "endFrame": 54479,
+    "text": "最後に",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "708",
+    "startFrame": 54482,
+    "endFrame": 54549,
+    "text": "お知らせをさせてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "709",
+    "startFrame": 54552,
+    "endFrame": 54619,
+    "text": "今日紹介した",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "710",
+    "startFrame": 54622,
+    "endFrame": 54689,
+    "text": "求人サイト10選。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "711",
+    "startFrame": 54692,
+    "endFrame": 54759,
+    "text": "登録方法と",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "712",
+    "startFrame": 54762,
+    "endFrame": 54828,
+    "text": "応募文のテンプレを",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "713",
+    "startFrame": 54831,
+    "endFrame": 54890,
+    "text": "公式LINEでまとめて配布してます。",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "714",
+    "startFrame": 54893,
+    "endFrame": 54951,
+    "text": "コピペで使える応募文テンプレ。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "715",
+    "startFrame": 54954,
+    "endFrame": 55013,
+    "text": "各サイトの登録手順。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "716",
+    "startFrame": 55016,
+    "endFrame": 55075,
+    "text": "全部入ってます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "717",
+    "startFrame": 55078,
+    "endFrame": 55136,
+    "text": "あと",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "718",
+    "startFrame": 55139,
+    "endFrame": 55198,
+    "text": "自分に合う副業がわかる",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "719",
+    "startFrame": 55201,
+    "endFrame": 55278,
+    "text": "「AI副業診断ツール」と",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "720",
+    "startFrame": 55281,
+    "endFrame": 55359,
+    "text": "10種類以上のAI活用法を",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "721",
+    "startFrame": 55362,
+    "endFrame": 55439,
+    "text": "まとめた",
+    "style": "emphasis",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "722",
+    "startFrame": 55442,
+    "endFrame": 55520,
+    "text": "「AI副業大百科」も",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "723",
+    "startFrame": 55523,
+    "endFrame": 55600,
+    "text": "一緒にプレゼントしてます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "724",
+    "startFrame": 55603,
+    "endFrame": 55676,
+    "text": "さっき話した",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "725",
+    "startFrame": 55679,
+    "endFrame": 55751,
+    "text": "僕のスクールについても",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "726",
+    "startFrame": 55754,
+    "endFrame": 55827,
+    "text": "興味がある人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "727",
+    "startFrame": 55829,
+    "endFrame": 55902,
+    "text": "公式LINEで詳細を見られます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "728",
+    "startFrame": 55905,
+    "endFrame": 55977,
+    "text": "ただ繰り返しになりますが",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "729",
+    "startFrame": 55980,
+    "endFrame": 56053,
+    "text": "これは有料です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "730",
+    "startFrame": 56056,
+    "endFrame": 56128,
+    "text": "お金をかけたくない人は",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "731",
+    "startFrame": 56131,
+    "endFrame": 56190,
+    "text": "今日紹介した無料サイトから",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "732",
+    "startFrame": 56193,
+    "endFrame": 56253,
+    "text": "始めてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "733",
+    "startFrame": 56256,
+    "endFrame": 56316,
+    "text": "無料で始めても",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "734",
+    "startFrame": 56319,
+    "endFrame": 56378,
+    "text": "月10万円くらいは",
+    "style": "gold",
+    "highlight": [],
+    "animation": "slideIn"
+  },
+  {
+    "id": "735",
+    "startFrame": 56381,
+    "endFrame": 56441,
+    "text": "全然いけます。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "736",
+    "startFrame": 56444,
+    "endFrame": 56514,
+    "text": "概要欄から登録してみてください。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "737",
+    "startFrame": 56517,
+    "endFrame": 56587,
+    "text": "無料ですし",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "738",
+    "startFrame": 56590,
+    "endFrame": 56660,
+    "text": "押し売りは一切しません。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "739",
+    "startFrame": 56663,
+    "endFrame": 56733,
+    "text": "今日紹介した",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "740",
+    "startFrame": 56736,
+    "endFrame": 56806,
+    "text": "在宅ワークの探し方。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "741",
+    "startFrame": 56809,
+    "endFrame": 56901,
+    "text": "求人サイト10選と",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "742",
+    "startFrame": 56904,
+    "endFrame": 56995,
+    "text": "AI同人販売。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "743",
+    "startFrame": 56998,
+    "endFrame": 57090,
+    "text": "どっちもウマい道です。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "744",
+    "startFrame": 57093,
+    "endFrame": 57184,
+    "text": "馬だけに。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "745",
+    "startFrame": 57187,
+    "endFrame": 57279,
+    "text": "あとはやるかやらないか。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "746",
+    "startFrame": 57282,
+    "endFrame": 57339,
+    "text": "それだけです。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "747",
+    "startFrame": 57342,
+    "endFrame": 57399,
+    "text": "それではまた",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "748",
+    "startFrame": 57402,
+    "endFrame": 57459,
+    "text": "次の動画で会いましょう。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  },
+  {
+    "id": "749",
+    "startFrame": 57462,
+    "endFrame": 57529,
+    "text": "以上、馬井でした。",
+    "style": "normal",
+    "highlight": [],
+    "animation": "fadeOnly"
+  }
+]

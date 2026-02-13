@@ -1,0 +1,427 @@
+{
+  "metadata": {
+    "videoTitle": "2026年に避けるべき副業と始めるべき副業",
+    "fps": 30,
+    "totalSeconds": 1309,
+    "recommendedCount": 52,
+    "generatedAt": "2026-02-12"
+  },
+  "prompts": [
+    {
+      "id": "001",
+      "title": "イントロ - 2026年副業失敗",
+      "startSec": 0,
+      "endSec": 5,
+      "keyPhrase": "2026年",
+      "type": "infographic"
+    },
+    {
+      "id": "002",
+      "title": "AI美女で収益激減",
+      "startSec": 100,
+      "endSec": 110,
+      "keyPhrase": "60分の1",
+      "type": "infographic"
+    },
+    {
+      "id": "003",
+      "title": "セクション: 避けるべき副業3選",
+      "startSec": 195,
+      "endSec": 205,
+      "keyPhrase": "NG副業3つ",
+      "type": "infographic"
+    },
+    {
+      "id": "004",
+      "title": "①データ入力",
+      "startSec": 210,
+      "endSec": 220,
+      "keyPhrase": "①データ入力",
+      "type": "infographic"
+    },
+    {
+      "id": "005",
+      "title": "データ入力の時給",
+      "startSec": 242,
+      "endSec": 252,
+      "keyPhrase": "時給150円",
+      "type": "infographic"
+    },
+    {
+      "id": "006",
+      "title": "②アンケートモニター",
+      "startSec": 256,
+      "endSec": 266,
+      "keyPhrase": "②アンケート",
+      "type": "infographic"
+    },
+    {
+      "id": "007",
+      "title": "アンケートの時給",
+      "startSec": 270,
+      "endSec": 280,
+      "keyPhrase": "時給80円",
+      "type": "infographic"
+    },
+    {
+      "id": "008",
+      "title": "③AI美女・AIショート動画",
+      "startSec": 279,
+      "endSec": 289,
+      "keyPhrase": "③AI美女",
+      "type": "infographic"
+    },
+    {
+      "id": "009",
+      "title": "AI美女の問題点",
+      "startSec": 295,
+      "endSec": 305,
+      "keyPhrase": "集客必須",
+      "type": "infographic"
+    },
+    {
+      "id": "010",
+      "title": "避けるべき副業の共通点",
+      "startSec": 368,
+      "endSec": 378,
+      "keyPhrase": "共通点3つ",
+      "type": "infographic"
+    },
+    {
+      "id": "011",
+      "title": "おすすめ副業2つ",
+      "startSec": 404,
+      "endSec": 414,
+      "keyPhrase": "おすすめ2つ",
+      "type": "infographic"
+    },
+    {
+      "id": "012",
+      "title": "AIライティング",
+      "startSec": 412,
+      "endSec": 422,
+      "keyPhrase": "ライティング",
+      "type": "infographic"
+    },
+    {
+      "id": "013",
+      "title": "AI同人販売",
+      "startSec": 412,
+      "endSec": 422,
+      "keyPhrase": "AI同人",
+      "type": "infographic"
+    },
+    {
+      "id": "014",
+      "title": "おすすめの共通点",
+      "startSec": 424,
+      "endSec": 434,
+      "keyPhrase": "3つの強み",
+      "type": "infographic"
+    },
+    {
+      "id": "015",
+      "title": "セクション: AIライティング",
+      "startSec": 457,
+      "endSec": 467,
+      "keyPhrase": "①ライティング",
+      "type": "infographic"
+    },
+    {
+      "id": "016",
+      "title": "AI活用で作業時間半分",
+      "startSec": 480,
+      "endSec": 490,
+      "keyPhrase": "時間半分",
+      "type": "infographic"
+    },
+    {
+      "id": "017",
+      "title": "ライティング単価",
+      "startSec": 524,
+      "endSec": 534,
+      "keyPhrase": "時給9000円",
+      "type": "infographic"
+    },
+    {
+      "id": "018",
+      "title": "ライティング収益目安",
+      "startSec": 545,
+      "endSec": 555,
+      "keyPhrase": "月1〜10万",
+      "type": "infographic"
+    },
+    {
+      "id": "019",
+      "title": "受講生実例: ライティング",
+      "startSec": 557,
+      "endSec": 567,
+      "keyPhrase": "実例：月10万",
+      "type": "infographic"
+    },
+    {
+      "id": "020",
+      "title": "ブログから転換",
+      "startSec": 652,
+      "endSec": 662,
+      "keyPhrase": "500円→10万",
+      "type": "infographic"
+    },
+    {
+      "id": "021",
+      "title": "AIで効率3倍",
+      "startSec": 695,
+      "endSec": 705,
+      "keyPhrase": "効率3倍",
+      "type": "infographic"
+    },
+    {
+      "id": "022",
+      "title": "セクション: AI同人販売",
+      "startSec": 705,
+      "endSec": 715,
+      "keyPhrase": "②AI同人",
+      "type": "infographic"
+    },
+    {
+      "id": "023",
+      "title": "僕の主力事業",
+      "startSec": 720,
+      "endSec": 730,
+      "keyPhrase": "月30〜60万",
+      "type": "infographic"
+    },
+    {
+      "id": "024",
+      "title": "プラットフォーム依存なし",
+      "startSec": 735,
+      "endSec": 745,
+      "keyPhrase": "集客不要",
+      "type": "infographic"
+    },
+    {
+      "id": "025",
+      "title": "AI美女との違い",
+      "startSec": 740,
+      "endSec": 750,
+      "keyPhrase": "決定的違い",
+      "type": "infographic"
+    },
+    {
+      "id": "026",
+      "title": "資産型の強み",
+      "startSec": 807,
+      "endSec": 817,
+      "keyPhrase": "資産型",
+      "type": "infographic"
+    },
+    {
+      "id": "027",
+      "title": "新作で過去作も売れる",
+      "startSec": 828,
+      "endSec": 838,
+      "keyPhrase": "相乗効果",
+      "type": "infographic"
+    },
+    {
+      "id": "028",
+      "title": "AI同人販売 収益目安",
+      "startSec": 845,
+      "endSec": 855,
+      "keyPhrase": "月10〜20万",
+      "type": "infographic"
+    },
+    {
+      "id": "029",
+      "title": "受講生実例: AI同人販売",
+      "startSec": 857,
+      "endSec": 867,
+      "keyPhrase": "実例：月18万",
+      "type": "infographic"
+    },
+    {
+      "id": "030",
+      "title": "アンケートから転換",
+      "startSec": 962,
+      "endSec": 972,
+      "keyPhrase": "1500円→18万",
+      "type": "infographic"
+    },
+    {
+      "id": "031",
+      "title": "作品が積み上がる",
+      "startSec": 975,
+      "endSec": 985,
+      "keyPhrase": "積み上げ型",
+      "type": "infographic"
+    },
+    {
+      "id": "032",
+      "title": "どっちを選べばいい？",
+      "startSec": 990,
+      "endSec": 1000,
+      "keyPhrase": "どっち？",
+      "type": "infographic"
+    },
+    {
+      "id": "033",
+      "title": "確実な収入→ライティング",
+      "startSec": 1000,
+      "endSec": 1010,
+      "keyPhrase": "確実収入",
+      "type": "infographic"
+    },
+    {
+      "id": "034",
+      "title": "資産積上げ→AI同人",
+      "startSec": 1023,
+      "endSec": 1033,
+      "keyPhrase": "資産積上",
+      "type": "infographic"
+    },
+    {
+      "id": "035",
+      "title": "ウマが合う方を選ぶ",
+      "startSec": 1045,
+      "endSec": 1055,
+      "keyPhrase": "ウマが合う",
+      "type": "infographic"
+    },
+    {
+      "id": "036",
+      "title": "両方やるのが最強",
+      "startSec": 1080,
+      "endSec": 1090,
+      "keyPhrase": "両方最強",
+      "type": "infographic"
+    },
+    {
+      "id": "037",
+      "title": "両方で年収150万アップ",
+      "startSec": 1100,
+      "endSec": 1110,
+      "keyPhrase": "+150万",
+      "type": "infographic"
+    },
+    {
+      "id": "038",
+      "title": "まとめセクション",
+      "startSec": 1110,
+      "endSec": 1120,
+      "keyPhrase": "まとめ",
+      "type": "infographic"
+    },
+    {
+      "id": "039",
+      "title": "2026年避けるべき副業",
+      "startSec": 1120,
+      "endSec": 1130,
+      "keyPhrase": "NG副業",
+      "type": "infographic"
+    },
+    {
+      "id": "040",
+      "title": "2026年おすすめ副業",
+      "startSec": 1135,
+      "endSec": 1145,
+      "keyPhrase": "おすすめ2つ",
+      "type": "infographic"
+    },
+    {
+      "id": "041",
+      "title": "150倍の差",
+      "startSec": 1155,
+      "endSec": 1165,
+      "keyPhrase": "150倍の差",
+      "type": "infographic"
+    },
+    {
+      "id": "042",
+      "title": "2026年の選択",
+      "startSec": 1165,
+      "endSec": 1175,
+      "keyPhrase": "あなたの選択",
+      "type": "infographic"
+    },
+    {
+      "id": "043",
+      "title": "公式LINE特典",
+      "startSec": 1175,
+      "endSec": 1185,
+      "keyPhrase": "特典2つ",
+      "type": "infographic"
+    },
+    {
+      "id": "044",
+      "title": "AI副業診断ツール",
+      "startSec": 1185,
+      "endSec": 1195,
+      "keyPhrase": "診断ツール",
+      "type": "infographic"
+    },
+    {
+      "id": "045",
+      "title": "AI副業大百科",
+      "startSec": 1196,
+      "endSec": 1206,
+      "keyPhrase": "大百科",
+      "type": "infographic"
+    },
+    {
+      "id": "046",
+      "title": "LINE登録案内",
+      "startSec": 1215,
+      "endSec": 1225,
+      "keyPhrase": "LINE登録",
+      "type": "infographic"
+    },
+    {
+      "id": "047",
+      "title": "無料で安心",
+      "startSec": 1225,
+      "endSec": 1235,
+      "keyPhrase": "無料・安心",
+      "type": "infographic"
+    },
+    {
+      "id": "048",
+      "title": "大事なのは何を選ぶか",
+      "startSec": 1240,
+      "endSec": 1250,
+      "keyPhrase": "選択が命",
+      "type": "infographic"
+    },
+    {
+      "id": "049",
+      "title": "2026年一緒に",
+      "startSec": 1244,
+      "endSec": 1254,
+      "keyPhrase": "一緒に頑張ろう",
+      "type": "infographic"
+    },
+    {
+      "id": "050",
+      "title": "ウマい副業をウマく",
+      "startSec": 1254,
+      "endSec": 1264,
+      "keyPhrase": "ウマく稼ぐ",
+      "type": "infographic"
+    },
+    {
+      "id": "051",
+      "title": "それではまた",
+      "startSec": 1264,
+      "endSec": 1274,
+      "keyPhrase": "また次回",
+      "type": "infographic"
+    },
+    {
+      "id": "052",
+      "title": "以上馬井でした",
+      "startSec": 1274,
+      "endSec": 1284,
+      "keyPhrase": "馬井",
+      "type": "infographic"
+    }
+  ]
+}

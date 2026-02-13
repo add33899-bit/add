@@ -1,0 +1,477 @@
+#!/usr/bin/env python3
+"""
+台本テキストにWhisperのタイムスタンプを割り当てる（v8: 統合アプローチ）
+
+3つの改善を統合:
+1. 手動アンカーポイント - anchor_points.json から読み込み
+2. セグメント分割同期 - 30秒ごとに独立して同期
+3. Whisperセグメント活用 - 文単位のタイムスタンプを優先使用
+"""
+
+import json
+import re
+from pathlib import Path
+from difflib import SequenceMatcher
+
+# パス設定
+BASE_DIR = Path(__file__).parent.parent
+WHISPER_PATH = BASE_DIR / "transcripts" / "main-video-cut.json"
+SCRIPT_PATH = BASE_DIR / "public" / "script.txt"
+ANCHOR_PATH = BASE_DIR / "public" / "anchor_points.json"  # 手動アンカー
+OUTPUT_PATH = BASE_DIR / "transcripts" / "main-video-cut.synced.json"
+SUBTITLE_TS_PATH = BASE_DIR / "src" / "Subtitles" / "subtitleData.ts"
+
+# 設定
+FPS = 30
+MIN_DISPLAY_TIME = 0.4
+MAX_DISPLAY_TIME = 2.5
+SEGMENT_DURATION = 30.0  # セグメント分割の単位（秒）
+
+
+def load_whisper_data():
+    """Whisperの全データを読み込み（セグメント + ワード）"""
+    with open(WHISPER_PATH, 'r', encoding='utf-8') as f:
+        data = json.load(f)
+
+    # セグメント（文単位）
+    segments = []
+    for seg in data.get('segments', []):
+        segments.append({
+            'text': seg.get('text', '').strip(),
+            'start': seg['start'],
+            'end': seg['end']
+        })
+
+    # ワード
+    words = []
+    for seg in data.get('segments', []):
+        for w in seg.get('words', []):
+            word_text = w['word'].strip()
+            if word_text:
+                words.append({
+                    'word': word_text,
+                    'start': w['start'],
+                    'end': w['end']
+                })
+
+    duration = data.get('duration', 0)
+    return segments, words, duration
+
+
+def load_script():
+    """台本を読み込み"""
+    with open(SCRIPT_PATH, 'r', encoding='utf-8') as f:
+        lines = f.readlines()
+
+    sentences = []
+    for line in lines:
+        line = line.strip()
+        if not line:
+            continue
+
+        if line.startswith("【") and line.endswith("】"):
+            inner = line[1:-1]
+            if re.match(r'^[0-9０-９①-⑩]+$', inner):
+                continue
+            if "｜" in inner or "|" in inner:
+                continue
+            sentences.append(inner)
+            continue
+
+        sentences.append(line)
+
+    return sentences
+
+
+def load_manual_anchors():
+    """手動アンカーポイントを読み込み"""
+    if not ANCHOR_PATH.exists():
+        return []
+
+    with open(ANCHOR_PATH, 'r', encoding='utf-8') as f:
+        data = json.load(f)
+
+    return data.get('anchors', [])
+
+
+def normalize(text):
+    """テキストを正規化"""
+    text = re.sub(r'[、。！？!?「」『』（）\s・…,.]', '', text)
+    text = text.translate(str.maketrans('０１２３４５６７８９', '0123456789'))
+    return text.lower()
+
+
+def similarity(a, b):
+    """類似度を計算"""
+    if not a or not b:
+        return 0.0
+    return SequenceMatcher(None, normalize(a), normalize(b)).ratio()
+
+
+def match_sentence_to_whisper_segment(sentence, whisper_segments, start_idx, search_range=10):
+    """
+    台本の文をWhisperセグメントにマッチング
+    """
+    best_match = None
+    best_score = 0
+    best_idx = start_idx
+
+    end_idx = min(start_idx + search_range, len(whisper_segments))
+
+    for i in range(start_idx, end_idx):
+        seg = whisper_segments[i]
+        score = similarity(sentence, seg['text'])
+
+        if score > best_score:
+            best_score = score
+            best_match = seg
+            best_idx = i
+
+    return best_match, best_score, best_idx
+
+
+def build_anchor_map(sentences, manual_anchors, whisper_segments, duration):
+    """
+    アンカーポイントのマップを構築
+
+    アンカーソース:
+    1. 手動アンカー（最優先）
+    2. Whisperセグメントマッチ（高スコアのみ）
+    3. セグメント境界（30秒ごと）
+    """
+    anchors = []  # [(sentence_idx, timestamp), ...]
+
+    # 1. 手動アンカーを追加
+    for anchor in manual_anchors:
+        sent_idx = anchor.get('sentence_id', 0) - 1  # 1-indexed to 0-indexed
+        timestamp = anchor.get('timestamp', 0)
+        if 0 <= sent_idx < len(sentences):
+            anchors.append({
+                'sentence_idx': sent_idx,
+                'timestamp': timestamp,
+                'source': 'manual',
+                'score': 1.0
+            })
+            print(f"    手動アンカー: 文{sent_idx+1} → {timestamp:.1f}秒")
+
+    # 2. Whisperセグメントから高スコアマッチを追加
+    whisper_idx = 0
+    for sent_idx, sentence in enumerate(sentences):
+        if whisper_idx >= len(whisper_segments):
+            break
+
+        match, score, new_idx = match_sentence_to_whisper_segment(
+            sentence, whisper_segments, whisper_idx, search_range=5
+        )
+
+        if match and score >= 0.6:  # 60%以上の類似度でアンカー
+            # 既存の手動アンカーと重複しないか確認
+            is_duplicate = any(
+                abs(a['sentence_idx'] - sent_idx) <= 2
+                for a in anchors
+            )
+            if not is_duplicate:
+                anchors.append({
+                    'sentence_idx': sent_idx,
+                    'timestamp': match['start'],
+                    'source': 'whisper_segment',
+                    'score': score
+                })
+
+            whisper_idx = new_idx + 1
+        else:
+            whisper_idx += 1
+
+    # 3. セグメント境界アンカーを追加（30秒ごと）
+    total_chars = sum(len(s) for s in sentences)
+    char_positions = []
+    pos = 0
+    for s in sentences:
+        char_positions.append(pos)
+        pos += len(s)
+
+    for seg_time in range(0, int(duration), int(SEGMENT_DURATION)):
+        # この時刻に対応する文を探す
+        target_ratio = seg_time / duration if duration > 0 else 0
+        target_char_pos = int(target_ratio * total_chars)
+
+        # 最も近い文を探す
+        best_sent_idx = 0
+        best_diff = float('inf')
+        for i, cp in enumerate(char_positions):
+            diff = abs(cp - target_char_pos)
+            if diff < best_diff:
+                best_diff = diff
+                best_sent_idx = i
+
+        # 既存のアンカーと重複しないか確認
+        is_duplicate = any(
+            abs(a['sentence_idx'] - best_sent_idx) <= 3
+            for a in anchors
+        )
+        if not is_duplicate and seg_time > 0:
+            anchors.append({
+                'sentence_idx': best_sent_idx,
+                'timestamp': float(seg_time),
+                'source': 'segment_boundary',
+                'score': 0.5
+            })
+
+    # sentence_idxでソート
+    anchors = sorted(anchors, key=lambda x: x['sentence_idx'])
+
+    # 単調増加を保証（timestampが減少するアンカーを除去）
+    monotonic_anchors = []
+    last_timestamp = 0
+    for a in anchors:
+        if a['timestamp'] > last_timestamp:
+            monotonic_anchors.append(a)
+            last_timestamp = a['timestamp']
+
+    # 開始と終了を追加
+    if not monotonic_anchors or monotonic_anchors[0]['sentence_idx'] > 0:
+        monotonic_anchors.insert(0, {
+            'sentence_idx': 0,
+            'timestamp': whisper_segments[0]['start'] if whisper_segments else 0,
+            'source': 'start',
+            'score': 1.0
+        })
+
+    if not monotonic_anchors or monotonic_anchors[-1]['sentence_idx'] < len(sentences) - 1:
+        monotonic_anchors.append({
+            'sentence_idx': len(sentences) - 1,
+            'timestamp': duration - 1,
+            'source': 'end',
+            'score': 1.0
+        })
+
+    return monotonic_anchors
+
+
+def interpolate_with_anchors(sentences, anchors, duration):
+    """
+    アンカーポイント間を補間して各文にタイムスタンプを割り当て
+    """
+    synced = []
+
+    for sent_idx, sentence in enumerate(sentences):
+        # この文を囲むアンカーを見つける
+        prev_anchor = anchors[0]
+        next_anchor = anchors[-1]
+
+        for a in anchors:
+            if a['sentence_idx'] <= sent_idx:
+                prev_anchor = a
+            if a['sentence_idx'] >= sent_idx:
+                next_anchor = a
+                break
+
+        # アンカー間で補間
+        anchor_sent_span = next_anchor['sentence_idx'] - prev_anchor['sentence_idx']
+        anchor_time_span = next_anchor['timestamp'] - prev_anchor['timestamp']
+
+        if anchor_sent_span > 0 and anchor_time_span > 0:
+            # 文インデックスベースで補間
+            sent_offset = sent_idx - prev_anchor['sentence_idx']
+            ratio = sent_offset / anchor_sent_span
+
+            start_time = prev_anchor['timestamp'] + ratio * anchor_time_span
+
+            # 次の文の開始時刻を計算して終了時刻とする
+            next_sent_offset = sent_offset + 1
+            next_ratio = next_sent_offset / anchor_sent_span
+            end_time = prev_anchor['timestamp'] + next_ratio * anchor_time_span
+        else:
+            start_time = prev_anchor['timestamp']
+            end_time = start_time + 1.0
+
+        # 表示時間の制限
+        display_time = end_time - start_time
+        if display_time < MIN_DISPLAY_TIME:
+            end_time = start_time + MIN_DISPLAY_TIME
+        elif display_time > MAX_DISPLAY_TIME:
+            end_time = start_time + MAX_DISPLAY_TIME
+
+        # 動画の長さを超えないように
+        if end_time > duration:
+            end_time = duration
+        if start_time >= duration:
+            start_time = max(0, duration - 1)
+            end_time = duration
+
+        # 前の字幕との連続性
+        if synced:
+            prev_end = synced[-1]['end']
+            if start_time < prev_end:
+                start_time = prev_end
+            elif start_time > prev_end + 0.02:
+                # 隙間を埋める
+                synced[-1]['end'] = round(min(start_time, synced[-1]['start'] + MAX_DISPLAY_TIME), 3)
+
+            if end_time <= start_time:
+                end_time = start_time + MIN_DISPLAY_TIME
+
+        synced.append({
+            'id': sent_idx + 1,
+            'text': sentence,
+            'start': round(start_time, 3),
+            'end': round(end_time, 3)
+        })
+
+    return synced
+
+
+def generate_subtitle_ts(synced_sentences, output_path):
+    """subtitleData.tsを生成"""
+    lines = ['export const subtitleData = [']
+    for s in synced_sentences:
+        start_frame = int(s['start'] * FPS)
+        end_frame = int(s['end'] * FPS)
+        text = s['text'].replace('`', '\\`').replace('$', '\\$')
+        lines.append(f'  {{ id: {s["id"]}, startFrame: {start_frame}, endFrame: {end_frame}, text: `{text}`, style: "normal" }},')
+    lines.append('];')
+
+    with open(output_path, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(lines))
+
+
+def create_sample_anchor_file():
+    """サンプルのアンカーポイントファイルを作成"""
+    if ANCHOR_PATH.exists():
+        return
+
+    sample = {
+        "description": "手動アンカーポイント設定",
+        "usage": "sentence_idは1から始まる文番号、timestampは秒",
+        "anchors": [
+            # {"sentence_id": 1, "timestamp": 1.0},
+            # {"sentence_id": 100, "timestamp": 120.0},
+        ]
+    }
+
+    with open(ANCHOR_PATH, 'w', encoding='utf-8') as f:
+        json.dump(sample, f, ensure_ascii=False, indent=2)
+
+    print(f"  サンプルアンカーファイルを作成: {ANCHOR_PATH}")
+
+
+def main():
+    print("=" * 60)
+    print("台本同期 v8: 統合アプローチ")
+    print("  - 手動アンカーポイント")
+    print("  - セグメント分割同期")
+    print("  - Whisperセグメントマッチング")
+    print("=" * 60)
+
+    print("\nWhisperデータを読み込み中...")
+    whisper_segments, words, duration = load_whisper_data()
+    print(f"  セグメント数: {len(whisper_segments)}")
+    print(f"  ワード数: {len(words)}")
+    print(f"  動画長さ: {duration:.1f}秒")
+
+    print("\n台本を読み込み中...")
+    sentences = load_script()
+    print(f"  文数: {len(sentences)}")
+    print(f"  総文字数: {sum(len(s) for s in sentences)}")
+
+    print("\n手動アンカーを読み込み中...")
+    create_sample_anchor_file()
+    manual_anchors = load_manual_anchors()
+    print(f"  手動アンカー数: {len(manual_anchors)}")
+
+    print("\nアンカーマップを構築中...")
+    anchors = build_anchor_map(sentences, manual_anchors, whisper_segments, duration)
+
+    # アンカー統計
+    manual_count = sum(1 for a in anchors if a['source'] == 'manual')
+    whisper_count = sum(1 for a in anchors if a['source'] == 'whisper_segment')
+    boundary_count = sum(1 for a in anchors if a['source'] == 'segment_boundary')
+
+    print(f"  総アンカー数: {len(anchors)}")
+    print(f"    - 手動: {manual_count}")
+    print(f"    - Whisperセグメント: {whisper_count}")
+    print(f"    - セグメント境界: {boundary_count}")
+
+    print("\n補間処理中...")
+    synced = interpolate_with_anchors(sentences, anchors, duration)
+
+    print(f"\n結果:")
+    print(f"  総文数: {len(synced)}")
+    print(f"  カバー範囲: {synced[0]['start']:.1f}秒 〜 {synced[-1]['end']:.1f}秒")
+
+    # 結果を保存
+    result = {
+        'language': 'japanese',
+        'duration': duration,
+        'sentence_count': len(synced),
+        'anchor_count': len(anchors),
+        'sentences': synced
+    }
+
+    with open(OUTPUT_PATH, 'w', encoding='utf-8') as f:
+        json.dump(result, f, ensure_ascii=False, indent=2)
+
+    # 品質チェック
+    gaps = []
+    long_displays = []
+    for i, s in enumerate(synced):
+        display_time = s['end'] - s['start']
+        if display_time > MAX_DISPLAY_TIME + 0.1:
+            long_displays.append((i+1, display_time))
+        if i > 0:
+            gap = s['start'] - synced[i-1]['end']
+            if gap > 0.1:
+                gaps.append((i+1, gap))
+
+    print(f"\n品質チェック:")
+    print(f"  {MAX_DISPLAY_TIME}秒以上の表示: {len(long_displays)}件")
+    print(f"  0.1秒以上の隙間: {len(gaps)}箇所")
+
+    # subtitleData.tsを生成
+    print(f"\nsubtitleData.tsを生成中...")
+    generate_subtitle_ts(synced, SUBTITLE_TS_PATH)
+    print(f"  出力: {SUBTITLE_TS_PATH}")
+
+    # アンカー詳細を表示
+    print("\n" + "=" * 60)
+    print("アンカーポイント一覧")
+    print("=" * 60)
+    for a in anchors[:20]:
+        sent_text = sentences[a['sentence_idx']][:20] if a['sentence_idx'] < len(sentences) else '?'
+        print(f"  文{a['sentence_idx']+1:3d} [{a['timestamp']:6.1f}s] ({a['source']:15s}) {sent_text}...")
+
+    if len(anchors) > 20:
+        print(f"  ... 他 {len(anchors) - 20} 件")
+
+    # サンプル出力
+    print("\n" + "=" * 60)
+    print("サンプル出力")
+    print("=" * 60)
+
+    print("\n【最初の15文】")
+    for s in synced[:15]:
+        dur = s['end'] - s['start']
+        print(f"  [{s['start']:6.2f}-{s['end']:6.2f}] ({dur:.1f}s) {s['text'][:25]}")
+
+    print("\n【中間地点】")
+    mid = len(synced) // 2
+    for s in synced[mid-2:mid+3]:
+        dur = s['end'] - s['start']
+        print(f"  [{s['start']:6.2f}-{s['end']:6.2f}] ({dur:.1f}s) {s['text'][:25]}")
+
+    print("\n【最後の5文】")
+    for s in synced[-5:]:
+        dur = s['end'] - s['start']
+        print(f"  [{s['start']:6.2f}-{s['end']:6.2f}] ({dur:.1f}s) {s['text'][:25]}")
+
+    print("\n" + "=" * 60)
+    print("手動アンカーの追加方法")
+    print("=" * 60)
+    print(f"  1. {ANCHOR_PATH} を編集")
+    print('  2. "anchors" 配列に追加:')
+    print('     {"sentence_id": 100, "timestamp": 120.0}')
+    print("  3. このスクリプトを再実行")
+
+
+if __name__ == '__main__':
+    main()
